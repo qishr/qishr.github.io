@@ -14,7 +14,8 @@ Direct Known Subtypes:<br/>
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __TrackableObject__<br/>extends [AbstractTrackable](../../../../../../io/github/qishr/cascara/common/trackable/AbstractTrackable.md)
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public class __TrackableObject__<br/>extends [AbstractTrackable](../../../../../../io/github/qishr/cascara/common/trackable/AbstractTrackable.md)
 </span>
 
 
@@ -38,7 +39,7 @@ Direct Known Subtypes:<br/>
 | public final [Trackable](../../../../../../io/github/qishr/cascara/common/trackable/Trackable.md)[]               | [getTrackables](#gettrackables)()                                                                                                                                                                                                 |             |
 | public final [Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)               | [getTrackablesMap](#gettrackablesmap)()                                                                                                                                                                                           |             |
 | public final [Trackable](../../../../../../io/github/qishr/cascara/common/trackable/Trackable.md)                 | [getTrackable](#gettrackable)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)                                                                                                   |             |
-| public final [TrackableArray](../../../../../../io/github/qishr/cascara/common/trackable/TrackableArray.md)       | [getTrackableArray](#gettrackablearray)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)                                                                                         |             |
+| public final [TrackableList](../../../../../../io/github/qishr/cascara/common/trackable/TrackableList.md)         | [getTrackableList](#gettrackablelist)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)                                                                                           |             |
 | public final [AbstractTrackable](../../../../../../io/github/qishr/cascara/common/trackable/AbstractTrackable.md) | [getObjectProperty](#getobjectproperty)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)                                                                                         |             |
 | public [Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)                     | [getDataContext](#getdatacontext)()                                                                                                                                                                                               |             |
 | public [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)               | [get](#get)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)                                                                                                                     |             |
@@ -143,9 +144,9 @@ invalidate, removeInvalidationTracker, addInvalidationTracker
 
 ---
 
-### getTrackableArray
+### getTrackableList
 
-<span style="font-family: monospace; font-size: 80%;">public final [TrackableArray](../../../../../../io/github/qishr/cascara/common/trackable/TrackableArray.md) __getTrackableArray__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)</span>
+<span style="font-family: monospace; font-size: 80%;">public final [TrackableList](../../../../../../io/github/qishr/cascara/common/trackable/TrackableList.md) __getTrackableList__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) key)</span>
 
 
 

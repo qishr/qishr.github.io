@@ -34,8 +34,8 @@ All Implemented Interfaces:<br/>
 | public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)                         | [getChildren](#getchildren)()                                                                                                                      |                                                             |
 | public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)                         | [getComments](#getcomments)()                                                                                                                      |                                                             |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)                     | [getLexeme](#getlexeme)()                                                                                                                          | Returns the original raw string as seen in the source file. |
-| public int                                                                                                              | [asInteger](#asinteger)()                                                                                                                          |                                                             |
-| public int                                                                                                              | [asInteger](#asinteger)(int defaultValue)                                                                                                          |                                                             |
+| public int                                                                                                              | [asInt](#asint)()                                                                                                                                  |                                                             |
+| public int                                                                                                              | [asInt](#asint)(int defaultValue)                                                                                                                  |                                                             |
 | public double                                                                                                           | [asDouble](#asdouble)()                                                                                                                            |                                                             |
 | public double                                                                                                           | [asDouble](#asdouble)(double defaultValue)                                                                                                         |                                                             |
 | public boolean                                                                                                          | [asBoolean](#asboolean)()                                                                                                                          |                                                             |
@@ -144,9 +144,9 @@ Returns the original raw string as seen in the source file.
 
 ---
 
-### asInteger
+### asInt
 
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__()</span>
+<span style="font-family: monospace; font-size: 80%;">public int __asInt__()</span>
 
 
 
@@ -157,9 +157,9 @@ Returns the original raw string as seen in the source file.
 
 ---
 
-### asInteger
+### asInt
 
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__(int defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public int __asInt__(int defaultValue)</span>
 
 
 

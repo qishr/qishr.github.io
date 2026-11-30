@@ -7,7 +7,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public final class __CertPathValidationResult__</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public final class __CertPathValidationResult__</span>
 
 
 ## Method Summary
@@ -79,7 +80,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getStatus
 
-<span style="font-family: monospace; font-size: 80%;">public [SignatureStatus](../../../../../../../io/github/qishr/cascara/common/security/policy/SignatureStatus.md) __getStatus__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [SignatureStatus](../../../../../../../io/github/qishr/cascara/common/security/policy/SignatureStatus.md) __getStatus__()</span>
 
 
 
@@ -97,7 +99,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getFailedCertificate
 
-<span style="font-family: monospace; font-size: 80%;">public [X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html) __getFailedCertificate__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html) __getFailedCertificate__()</span>
 
 
 
@@ -106,7 +109,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getMessage
 
-<span style="font-family: monospace; font-size: 80%;">public [DiagnosticMessage](../../../../../../../io/github/qishr/cascara/common/diagnostic/message/DiagnosticMessage.md) __getMessage__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [DiagnosticMessage](../../../../../../../io/github/qishr/cascara/common/diagnostic/message/DiagnosticMessage.md) __getMessage__()</span>
 
 
 
@@ -115,7 +119,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getCertPath
 
-<span style="font-family: monospace; font-size: 80%;">public [CertPath](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/CertPath.html) __getCertPath__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [CertPath](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/CertPath.html) __getCertPath__()</span>
 
 
 
@@ -124,7 +129,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getTrustAnchor
 
-<span style="font-family: monospace; font-size: 80%;">public [TrustAnchor](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/TrustAnchor.html) __getTrustAnchor__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [TrustAnchor](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/TrustAnchor.html) __getTrustAnchor__()</span>
 
 
 
@@ -133,7 +139,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getTrustAnchorCertificate
 
-<span style="font-family: monospace; font-size: 80%;">public [X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html) __getTrustAnchorCertificate__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html) __getTrustAnchorCertificate__()</span>
 
 
 
@@ -142,7 +149,8 @@ Package [io.github.qishr.cascara.common.security.cert](index.md)
 
 ### getCause
 
-<span style="font-family: monospace; font-size: 80%;">public [Throwable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Throwable.html) __getCause__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [Throwable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Throwable.html) __getCause__()</span>
 
 
 

@@ -25,11 +25,11 @@ java.net.InetAddress Descriptor (handles Inet4Address and Inet6Address via host 
 
 ## Method Summary
 
-| Modifier and Type                                                                                            | Method                                                                                                                                                                                                                            | Description |
-|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public [InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)                                                                                                        |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)          | [toPrimitive](#toprimitive)([InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) jvmInstance)                                                                                    |             |
-| public boolean                                                                                               | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector) |             |
+| Modifier and Type                                                                                            | Method                                                                                                                                                                                                                                                   | Description |
+|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public [InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)                     |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)          | [toPrimitive](#toprimitive)([InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType) |             |
+| public boolean                                                                                               | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector)                        |             |
 
 
 ### Methods inherited from [AbstractScalarDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractScalarDescriptor.md)
@@ -45,7 +45,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 ### toJvmType
 
-<span style="font-family: monospace; font-size: 80%;">public [InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)</span>
+<span style="font-family: monospace; font-size: 80%;">public [InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 
@@ -54,7 +54,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 ### toPrimitive
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) jvmInstance)</span>
+<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([InetAddress](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/InetAddress.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 

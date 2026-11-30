@@ -89,7 +89,8 @@ create, addFile, listEntries, addFile, remove, getEntries, addDirectory, addFile
 
 ### open
 
-<span style="font-family: monospace; font-size: 80%;">public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md) __open__([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath, boolean verify)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md) __open__([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath, boolean verify)</span>
 
 
 
@@ -177,7 +178,8 @@ create, addFile, listEntries, addFile, remove, getEntries, addDirectory, addFile
 
 ### getModuleName
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getModuleName__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getModuleName__()</span>
 
 
 

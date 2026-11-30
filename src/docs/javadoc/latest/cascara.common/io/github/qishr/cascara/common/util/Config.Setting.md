@@ -17,21 +17,21 @@ Enclosing Class:<br/>
 
 ## Constructor Summary
 
-| Constructor                                                                                                                                                                                                                                                                                                                      | Description |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| Setting([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) value, Source source, [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) path) |             |
+| Constructor                                                                                                                                                                                                                                                                                                                                                                                                                                          | Description |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| Setting([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) value, [Source](../../../../../../../cascara.common.annotation/io/github/qishr/cascara/common/annotation/ConfigSetting.Source.md) source, [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) path) |             |
 
 
 
 ## Method Summary
 
-| Modifier and Type                                                                                   | Method                                                                                                               | Description |
-|-----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------|
-| public [Setting](../../../../../../io/github/qishr/cascara/common/util/Config.Setting.md)           | [copyFrom](#copyfrom)([Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<?> property) |             |
-| public [Setting](../../../../../../io/github/qishr/cascara/common/util/Config.Setting.md)           | [duplicate](#duplicate)()                                                                                            |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toString](#tostring)()                                                                                              |             |
-| public Source                                                                                       | [getSource](#getsource)()                                                                                            |             |
-| public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getPath](#getpath)()                                                                                                |             |
+| Modifier and Type                                                                                                                 | Method                                                                                                               | Description |
+|-----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------|
+| public [Setting](../../../../../../io/github/qishr/cascara/common/util/Config.Setting.md)                                         | [copyFrom](#copyfrom)([Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<?> property) |             |
+| public [Setting](../../../../../../io/github/qishr/cascara/common/util/Config.Setting.md)                                         | [duplicate](#duplicate)()                                                                                            |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)                               | [toString](#tostring)()                                                                                              |             |
+| public [Source](../../../../../../../cascara.common.annotation/io/github/qishr/cascara/common/annotation/ConfigSetting.Source.md) | [getSource](#getsource)()                                                                                            |             |
+| public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html)                               | [getPath](#getpath)()                                                                                                |             |
 
 
 ### Methods inherited from [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)
@@ -82,7 +82,7 @@ asInteger, asLong, isEmpty, getValue, getValue, asBoolean, setValue, setPrimitiv
 
 ### getSource
 
-<span style="font-family: monospace; font-size: 80%;">public Source __getSource__()</span>
+<span style="font-family: monospace; font-size: 80%;">public [Source](../../../../../../../cascara.common.annotation/io/github/qishr/cascara/common/annotation/ConfigSetting.Source.md) __getSource__()</span>
 
 
 

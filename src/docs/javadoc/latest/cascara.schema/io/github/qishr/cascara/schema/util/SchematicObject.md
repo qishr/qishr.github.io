@@ -41,7 +41,7 @@ removeInvalidationTracker, invalidate, addInvalidationTracker
 
 ### Methods inherited from [TrackableObject](../../../../../../../cascara.common/io/github/qishr/cascara/common/trackable/TrackableObject.md)
 
-setAdditionalPropertiesAllowed, getTrackableArray, getUri, putUserData, getString, getTrackable, getTrackables, getInteger, getPath, getValues, getObjectProperty, getDataContext, getLong, getTrackablesMap, get, getUserData, additionalPropertiesAllowed, getValuesMap, getBoolean
+setAdditionalPropertiesAllowed, getTrackableList, getUri, putUserData, getString, getTrackable, getTrackables, getInteger, getPath, getValues, getObjectProperty, getDataContext, getLong, getTrackablesMap, get, getUserData, additionalPropertiesAllowed, getValuesMap, getBoolean
 
 
 ## Method Details

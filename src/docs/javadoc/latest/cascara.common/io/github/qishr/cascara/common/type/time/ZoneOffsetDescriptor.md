@@ -25,11 +25,11 @@ java.time.ZoneOffset Descriptor
 
 ## Method Summary
 
-| Modifier and Type                                                                                           | Method                                                                                                                                                                                                                            | Description |
-|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public [ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)                                                                                                        |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)         | [toPrimitive](#toprimitive)([ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) jvmInstance)                                                                                     |             |
-| public boolean                                                                                              | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector) |             |
+| Modifier and Type                                                                                           | Method                                                                                                                                                                                                                                                  | Description |
+|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public [ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)                    |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)         | [toPrimitive](#toprimitive)([ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType) |             |
+| public boolean                                                                                              | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector)                       |             |
 
 
 ### Methods inherited from [AbstractScalarDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractScalarDescriptor.md)
@@ -45,7 +45,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 ### toJvmType
 
-<span style="font-family: monospace; font-size: 80%;">public [ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)</span>
+<span style="font-family: monospace; font-size: 80%;">public [ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 
@@ -54,7 +54,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 ### toPrimitive
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) jvmInstance)</span>
+<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([ZoneOffset](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/time/ZoneOffset.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 

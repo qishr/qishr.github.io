@@ -9,7 +9,8 @@ Package [io.github.qishr.cascara.common.trackable.property](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __TrackableStringProperty__<br/>extends [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public class __TrackableStringProperty__<br/>extends [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)>
 </span>
 
 

@@ -41,7 +41,9 @@ All Known Implementing Classes:<br/>
 | public abstract [SequenceAstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/SequenceAstNode.md) | [getSequence](#getsequence)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key)                                                                                                              |             |
 | public abstract [ScalarAstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)     | [getScalar](#getscalar)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key)                                                                                                                  |             |
 | public default [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)        | [getString](#getstring)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key)                                                                                                                  |             |
-| public default int                                                                                                 | [getInteger](#getinteger)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, int defaultValue)                                                                                              |             |
+| public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html)        | [getNumber](#getnumber)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) defaultValue)       |             |
+| public default long                                                                                                | [getInteger](#getinteger)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, long defaultValue)                                                                                             |             |
+| public default int                                                                                                 | [getInt](#getint)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, int defaultValue)                                                                                                      |             |
 | public default double                                                                                              | [getDouble](#getdouble)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, double defaultValue)                                                                                             |             |
 | public default boolean                                                                                             | [getBoolean](#getboolean)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, boolean defaultValue)                                                                                          |             |
 | public default int                                                                                                 | [getInteger](#getinteger)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key)                                                                                                                |             |
@@ -252,9 +254,27 @@ Returns the string value of the map entry, or null if it doesn't exist.
 
 ---
 
+### getNumber
+
+<span style="font-family: monospace; font-size: 80%;">public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) __getNumber__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) defaultValue)</span>
+
+
+
+
+---
+
 ### getInteger
 
-<span style="font-family: monospace; font-size: 80%;">public default int __getInteger__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, int defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public default long __getInteger__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, long defaultValue)</span>
+
+
+
+
+---
+
+### getInt
+
+<span style="font-family: monospace; font-size: 80%;">public default int __getInt__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key, int defaultValue)</span>
 
 
 

@@ -108,7 +108,9 @@ nav:
           - ZIP: javadoc/latest/cascara.common/io/github/qishr/cascara/common/util/ZipFile.md
   - Getting Started:
       - Overview: cascara/getting-started/index.md
-      - Building from Source: cascara/getting-started/building-from-source.md
+      - Building from Source:
+          - Core Modules: cascara/getting-started/building-from-source/core-modules.md
+          - Additional Modules: cascara/getting-started/building-from-source/additional-modules.md
   - Language Processors Collection:
       - Overview: cascara/language-processors/index.md
       - Cascara YAML:

@@ -5,12 +5,13 @@ Package [io.github.qishr.cascara.common.lang.util](index.md)
         io.github.qishr.cascara.common.lang.util.AstTreeData<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [TreeData](../../../../../../../io/github/qishr/cascara/common/data/TreeData.md)<[AstTreeData](../../../../../../../io/github/qishr/cascara/common/lang/util/AstTreeData.md), [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md)>
+    [TreeData](../../../../../../../io/github/qishr/cascara/common/util/TreeData.md)<[AstTreeData](../../../../../../../io/github/qishr/cascara/common/lang/util/AstTreeData.md), [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md)>
 
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __AstTreeData__</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public class __AstTreeData__</span>
 
 
 ## Constructor Summary
@@ -49,7 +50,7 @@ All Implemented Interfaces:<br/>
 
 **Specified By:**
 
-[TreeData](../../../../../../../io/github/qishr/cascara/common/data/TreeData.md)
+[TreeData](../../../../../../../io/github/qishr/cascara/common/util/TreeData.md)
 
 
 ---
@@ -125,7 +126,7 @@ All Implemented Interfaces:<br/>
 
 **Specified By:**
 
-[TreeData](../../../../../../../io/github/qishr/cascara/common/data/TreeData.md)
+[TreeData](../../../../../../../io/github/qishr/cascara/common/util/TreeData.md)
 
 
 ---

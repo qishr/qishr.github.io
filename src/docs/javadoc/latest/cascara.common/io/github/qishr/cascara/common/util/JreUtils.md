@@ -53,7 +53,8 @@ Package [io.github.qishr.cascara.common.util](index.md)
 
 ### getResourceAsStream
 
-<span style="font-family: monospace; font-size: 80%;">public static [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) __getResourceAsStream__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<?> clazz, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) path)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public static [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) __getResourceAsStream__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<?> clazz, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) path)</span>
 
 Returns an `InputStream` for a JRE resource.
 
@@ -97,7 +98,8 @@ The `InputStream` returned by `Class.getResourceAsStream`.
 
 ### getModule
 
-<span style="font-family: monospace; font-size: 80%;">public static [Module](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Module.html) __getModule__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) moduleName)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public static [Module](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Module.html) __getModule__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) moduleName)</span>
 
 
 
@@ -115,7 +117,8 @@ The `InputStream` returned by `Class.getResourceAsStream`.
 
 ### getEffectiveClassLoader
 
-<span style="font-family: monospace; font-size: 80%;">public static [ClassLoader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/ClassLoader.html) __getEffectiveClassLoader__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static [ClassLoader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/ClassLoader.html) __getEffectiveClassLoader__()</span>
 
 
 
@@ -124,7 +127,8 @@ The `InputStream` returned by `Class.getResourceAsStream`.
 
 ### isRunningInTerminal
 
-<span style="font-family: monospace; font-size: 80%;">public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningInTerminal__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningInTerminal__()</span>
 
 
 
@@ -133,7 +137,8 @@ The `InputStream` returned by `Class.getResourceAsStream`.
 
 ### isRunningViaGradle
 
-<span style="font-family: monospace; font-size: 80%;">public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningViaGradle__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningViaGradle__()</span>
 
 
 
@@ -142,7 +147,8 @@ The `InputStream` returned by `Class.getResourceAsStream`.
 
 ### isRunningViaEclipse
 
-<span style="font-family: monospace; font-size: 80%;">public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningViaEclipse__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static @io.github.qishr.cascara.common.annotation.Experimental boolean __isRunningViaEclipse__()</span>
 
 
 

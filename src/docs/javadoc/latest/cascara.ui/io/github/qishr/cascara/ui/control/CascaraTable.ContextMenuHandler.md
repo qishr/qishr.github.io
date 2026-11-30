@@ -17,7 +17,7 @@ Enclosing Class:<br/>
 
 | Modifier and Type                                                                                                  | Method                                                                                                                                                                                                                                        | Description |
 |--------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public abstract [ContextMenu](https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/ContextMenu.html) | [requestMenu](#requestmenu)([TabularData](../../../../../../../cascara.common/io/github/qishr/cascara/common/data/TabularData.md) data, [MouseEvent](https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/input/MouseEvent.html) event) |             |
+| public abstract [ContextMenu](https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/ContextMenu.html) | [requestMenu](#requestmenu)([TabularData](../../../../../../../cascara.common/io/github/qishr/cascara/common/util/TabularData.md) data, [MouseEvent](https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/input/MouseEvent.html) event) |             |
 
 
 
@@ -25,7 +25,7 @@ Enclosing Class:<br/>
 
 ### requestMenu
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [ContextMenu](https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/ContextMenu.html) __requestMenu__([TabularData](../../../../../../../cascara.common/io/github/qishr/cascara/common/data/TabularData.md) data, [MouseEvent](https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/input/MouseEvent.html) event)</span>
+<span style="font-family: monospace; font-size: 80%;">public abstract [ContextMenu](https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/ContextMenu.html) __requestMenu__([TabularData](../../../../../../../cascara.common/io/github/qishr/cascara/common/util/TabularData.md) data, [MouseEvent](https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/input/MouseEvent.html) event)</span>
 
 
 

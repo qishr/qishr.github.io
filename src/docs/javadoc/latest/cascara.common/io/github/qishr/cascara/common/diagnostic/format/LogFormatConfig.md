@@ -8,7 +8,8 @@ Package [io.github.qishr.cascara.common.diagnostic.format](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __LogFormatConfig__<br/>extends [Config](../../../../../../../io/github/qishr/cascara/common/util/Config.md)
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public class __LogFormatConfig__<br/>extends [Config](../../../../../../../io/github/qishr/cascara/common/util/Config.md)
 </span>
 
 
@@ -34,14 +35,14 @@ Package [io.github.qishr.cascara.common.diagnostic.format](index.md)
 | public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setStackTraceLevel](#setstacktracelevel)([Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md) level) |             |
 | public boolean                                                                                                            | [includeProblemCodes](#includeproblemcodes)()                                                                                                |             |
 | public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncludeProblemCodes](#setincludeproblemcodes)(boolean b)                                                                                 |             |
-| public boolean                                                                                                            | [incluedTime](#incluedtime)()                                                                                                                |             |
+| public boolean                                                                                                            | [includeTime](#includetime)()                                                                                                                |             |
 | public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncludeTime](#setincludetime)(boolean b)                                                                                                 |             |
-| public boolean                                                                                                            | [incluedPid](#incluedpid)()                                                                                                                  |             |
-| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncluedPid](#setincluedpid)(boolean b)                                                                                                   |             |
-| public boolean                                                                                                            | [incluedThread](#incluedthread)()                                                                                                            |             |
-| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncluedThread](#setincluedthread)(boolean b)                                                                                             |             |
-| public boolean                                                                                                            | [incluedSource](#incluedsource)()                                                                                                            |             |
-| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncluedSource](#setincluedsource)(boolean b)                                                                                             |             |
+| public boolean                                                                                                            | [includePid](#includepid)()                                                                                                                  |             |
+| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncludePid](#setincludepid)(boolean b)                                                                                                   |             |
+| public boolean                                                                                                            | [includeThread](#includethread)()                                                                                                            |             |
+| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncludeThread](#setincludethread)(boolean b)                                                                                             |             |
+| public boolean                                                                                                            | [includeSource](#includesource)()                                                                                                            |             |
+| public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setIncludeSource](#setincludesource)(boolean b)                                                                                             |             |
 | public boolean                                                                                                            | [useSimpleClassName](#usesimpleclassname)()                                                                                                  |             |
 | public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md)        | [setUseSimpleClassName](#setusesimpleclassname)(boolean b)                                                                                   |             |
 
@@ -143,9 +144,9 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ---
 
-### incluedTime
+### includeTime
 
-<span style="font-family: monospace; font-size: 80%;">public boolean __incluedTime__()</span>
+<span style="font-family: monospace; font-size: 80%;">public boolean __includeTime__()</span>
 
 
 
@@ -161,54 +162,54 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ---
 
-### incluedPid
+### includePid
 
-<span style="font-family: monospace; font-size: 80%;">public boolean __incluedPid__()</span>
-
-
-
-
----
-
-### setIncluedPid
-
-<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncluedPid__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">public boolean __includePid__()</span>
 
 
 
 
 ---
 
-### incluedThread
+### setIncludePid
 
-<span style="font-family: monospace; font-size: 80%;">public boolean __incluedThread__()</span>
-
-
-
-
----
-
-### setIncluedThread
-
-<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncluedThread__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncludePid__(boolean b)</span>
 
 
 
 
 ---
 
-### incluedSource
+### includeThread
 
-<span style="font-family: monospace; font-size: 80%;">public boolean __incluedSource__()</span>
+<span style="font-family: monospace; font-size: 80%;">public boolean __includeThread__()</span>
 
 
 
 
 ---
 
-### setIncluedSource
+### setIncludeThread
 
-<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncluedSource__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncludeThread__(boolean b)</span>
+
+
+
+
+---
+
+### includeSource
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __includeSource__()</span>
+
+
+
+
+---
+
+### setIncludeSource
+
+<span style="font-family: monospace; font-size: 80%;">public [LogFormatConfig](../../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md) __setIncludeSource__(boolean b)</span>
 
 
 

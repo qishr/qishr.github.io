@@ -6,17 +6,15 @@
 
 === "All Classes and Interfaces"
 
-    | Class                                     | Description                                                                                                                |
-    |-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-    | [Diagnostic](Diagnostic.md)               | Represents a discrete event, log entry, or syntax/semantic problem identified during system runtime or source compilation. |
-    | [DiagnosticBuilder](DiagnosticBuilder.md) |                                                                                                                            |
+    | Class                       | Description                                                                                                                |
+    |-----------------------------|----------------------------------------------------------------------------------------------------------------------------|
+    | [Diagnostic](Diagnostic.md) | Represents a discrete event, log entry, or syntax/semantic problem identified during system runtime or source compilation. |
 
 
 === "Classes"
 
-    | Class                                     | Description                                                                                                                |
-    |-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-    | [Diagnostic](Diagnostic.md)               | Represents a discrete event, log entry, or syntax/semantic problem identified during system runtime or source compilation. |
-    | [DiagnosticBuilder](DiagnosticBuilder.md) |                                                                                                                            |
+    | Class                       | Description                                                                                                                |
+    |-----------------------------|----------------------------------------------------------------------------------------------------------------------------|
+    | [Diagnostic](Diagnostic.md) | Represents a discrete event, log entry, or syntax/semantic problem identified during system runtime or source compilation. |
 
 

@@ -5,7 +5,7 @@ Package [io.github.qishr.cascara.common.property](index.md)
         io.github.qishr.cascara.common.property.Property<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md), [Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)<[Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<T>>
+    [TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md), [Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)<[Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<T>>
 
 Direct Known Subtypes:<br/>
     [BooleanProperty](../../../../../../io/github/qishr/cascara/common/property/BooleanProperty.md), [IntegerProperty](../../../../../../io/github/qishr/cascara/common/property/IntegerProperty.md), [NumberProperty](../../../../../../io/github/qishr/cascara/common/property/NumberProperty.md), [StringProperty](../../../../../../io/github/qishr/cascara/common/property/StringProperty.md), [ArrayProperty](../../../../../../io/github/qishr/cascara/common/property/ArrayProperty.md), [TrackableProperty](../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md), [Setting](../../../../../../io/github/qishr/cascara/common/util/Config.Setting.md)
@@ -129,7 +129,7 @@ Direct Known Subtypes:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
@@ -232,7 +232,7 @@ Direct Known Subtypes:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
@@ -245,7 +245,7 @@ Direct Known Subtypes:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
@@ -258,7 +258,7 @@ Direct Known Subtypes:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---

@@ -6,15 +6,18 @@
 
 === "All Classes and Interfaces"
 
-    | Class                                 | Description |
-    |---------------------------------------|-------------|
-    | [ColorDefinition](ColorDefinition.md) |             |
-    | [ColorException](ColorException.md)   |             |
-    | [ColorMessage](ColorMessage.md)       |             |
-    | [ColorPrimitive](ColorPrimitive.md)   |             |
-    | [ColorUtils](ColorUtils.md)           |             |
-    | [HsbaColor](HsbaColor.md)             |             |
-    | [RgbaColor](RgbaColor.md)             |             |
+    | Class                                     | Description |
+    |-------------------------------------------|-------------|
+    | [Ansi16Color](Ansi16Color.md)             |             |
+    | [Ansi256Color](Ansi256Color.md)           |             |
+    | [ColorException](ColorException.md)       |             |
+    | [ColorMessage](ColorMessage.md)           |             |
+    | [ColorPresentation](ColorPresentation.md) |             |
+    | [ColorPrimitive](ColorPrimitive.md)       |             |
+    | [ColorUtils](ColorUtils.md)               |             |
+    | [HsbaColor](HsbaColor.md)                 |             |
+    | [HslaColor](HslaColor.md)                 |             |
+    | [RgbaColor](RgbaColor.md)                 |             |
 
 
 === "Interfaces"
@@ -26,19 +29,22 @@
 
 === "Classes"
 
-    | Class                                 | Description |
-    |---------------------------------------|-------------|
-    | [ColorDefinition](ColorDefinition.md) |             |
-    | [ColorException](ColorException.md)   |             |
-    | [ColorUtils](ColorUtils.md)           |             |
-    | [HsbaColor](HsbaColor.md)             |             |
-    | [RgbaColor](RgbaColor.md)             |             |
+    | Class                               | Description |
+    |-------------------------------------|-------------|
+    | [ColorException](ColorException.md) |             |
+    | [ColorUtils](ColorUtils.md)         |             |
+    | [HsbaColor](HsbaColor.md)           |             |
+    | [HslaColor](HslaColor.md)           |             |
+    | [RgbaColor](RgbaColor.md)           |             |
 
 
 === "Enum Classes"
 
-    | Class                           | Description |
-    |---------------------------------|-------------|
-    | [ColorMessage](ColorMessage.md) |             |
+    | Class                                     | Description |
+    |-------------------------------------------|-------------|
+    | [Ansi16Color](Ansi16Color.md)             |             |
+    | [Ansi256Color](Ansi256Color.md)           |             |
+    | [ColorMessage](ColorMessage.md)           |             |
+    | [ColorPresentation](ColorPresentation.md) |             |
 
 

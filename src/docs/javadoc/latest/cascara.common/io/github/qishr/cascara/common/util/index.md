@@ -24,18 +24,23 @@
     | [ModulePath](ModulePath.md)                   |                                                                           |
     | [Pair](Pair.md)                               |                                                                           |
     | [ReflectionUtils](ReflectionUtils.md)         |                                                                           |
-    | [StringUtils](StringUtils.md)                 |                                                                           |
+    | [TabularData](TabularData.md)                 | Data that can represent a row within a table                              |
+    | [TreeData](TreeData.md)                       |                                                                           |
+    | [TreeNode](TreeNode.md)                       |                                                                           |
     | [UriScheme](UriScheme.md)                     |                                                                           |
     | [ZipFile](ZipFile.md)                         |                                                                           |
 
 
 === "Interfaces"
 
-    | Class                                         | Description |
-    |-----------------------------------------------|-------------|
-    | [ArchiveFile](ArchiveFile.md)                 |             |
-    | [ContentTypeResolver](ContentTypeResolver.md) |             |
-    | [Duplicable](Duplicable.md)                   |             |
+    | Class                                         | Description                                  |
+    |-----------------------------------------------|----------------------------------------------|
+    | [ArchiveFile](ArchiveFile.md)                 |                                              |
+    | [ContentTypeResolver](ContentTypeResolver.md) |                                              |
+    | [Duplicable](Duplicable.md)                   |                                              |
+    | [TabularData](TabularData.md)                 | Data that can represent a row within a table |
+    | [TreeData](TreeData.md)                       |                                              |
+    | [TreeNode](TreeNode.md)                       |                                              |
 
 
 === "Classes"
@@ -55,7 +60,6 @@
     | [ModulePath](ModulePath.md)           |                                                                           |
     | [Pair](Pair.md)                       |                                                                           |
     | [ReflectionUtils](ReflectionUtils.md) |                                                                           |
-    | [StringUtils](StringUtils.md)         |                                                                           |
     | [ZipFile](ZipFile.md)                 |                                                                           |
 
 

@@ -40,7 +40,8 @@ All Known Implementing Classes:<br/>
 
 ### setKeys
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setKeys__([Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html), byte[]> keys)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setKeys__([Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html), byte[]> keys)</span>
 
 
 
@@ -49,7 +50,8 @@ All Known Implementing Classes:<br/>
 
 ### setSignatures
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setSignatures__([Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html), byte[]> signatures)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setSignatures__([Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html), byte[]> signatures)</span>
 
 
 
@@ -58,7 +60,8 @@ All Known Implementing Classes:<br/>
 
 ### setManifest
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setManifest__(byte[] rawManifestBytes)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [JarVerifier](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.md) __setManifest__(byte[] rawManifestBytes)</span>
 
 
 
@@ -94,7 +97,8 @@ All Known Implementing Classes:<br/>
 
 ### getSigners
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html) __getSigners__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html) __getSigners__()</span>
 
 
 
@@ -103,7 +107,8 @@ All Known Implementing Classes:<br/>
 
 ### getSigner
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [VerifiedSigner](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.VerifiedSigner.md) __getSigner__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [VerifiedSigner](../../../../../../../io/github/qishr/cascara/common/security/verifier/JarVerifier.VerifiedSigner.md) __getSigner__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)</span>
 
 
 

@@ -8,9 +8,9 @@
 
     | Class                                         | Description |
     |-----------------------------------------------|-------------|
-    | [ArrayChangeTracker](ArrayChangeTracker.md)   |             |
-    | [ArrayTracker](ArrayTracker.md)               |             |
     | [InvalidationTracker](InvalidationTracker.md) |             |
+    | [ListChangeTracker](ListChangeTracker.md)     |             |
+    | [ListTracker](ListTracker.md)                 |             |
     | [ValueTracker](ValueTracker.md)               |             |
 
 
@@ -18,15 +18,15 @@
 
     | Class                                         | Description |
     |-----------------------------------------------|-------------|
-    | [ArrayTracker](ArrayTracker.md)               |             |
     | [InvalidationTracker](InvalidationTracker.md) |             |
+    | [ListTracker](ListTracker.md)                 |             |
     | [ValueTracker](ValueTracker.md)               |             |
 
 
 === "Classes"
 
-    | Class                                       | Description |
-    |---------------------------------------------|-------------|
-    | [ArrayChangeTracker](ArrayChangeTracker.md) |             |
+    | Class                                     | Description |
+    |-------------------------------------------|-------------|
+    | [ListChangeTracker](ListChangeTracker.md) |             |
 
 

@@ -8,7 +8,6 @@ Cascara common APIs and utilities.
     | Package                                                                                                                                   | Description                                                                |
     |-------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|
     | [io.github.qishr.cascara.common.color](io/github/qishr/cascara/common/color/index.md)                                                     |                                                                            |
-    | [io.github.qishr.cascara.common.data](io/github/qishr/cascara/common/data/index.md)                                                       |                                                                            |
     | [io.github.qishr.cascara.common.diagnostic](io/github/qishr/cascara/common/diagnostic/index.md)                                           |                                                                            |
     | [io.github.qishr.cascara.common.diagnostic.format](io/github/qishr/cascara/common/diagnostic/format/index.md)                             |                                                                            |
     | [io.github.qishr.cascara.common.diagnostic.log](io/github/qishr/cascara/common/diagnostic/log/index.md)                                   |                                                                            |
@@ -44,6 +43,7 @@ Cascara common APIs and utilities.
     | [io.github.qishr.cascara.common.security.verifier](io/github/qishr/cascara/common/security/verifier/index.md)                             |                                                                            |
     | [io.github.qishr.cascara.common.semver](io/github/qishr/cascara/common/semver/index.md)                                                   |                                                                            |
     | [io.github.qishr.cascara.common.service](io/github/qishr/cascara/common/service/index.md)                                                 | Cascara Service Provider Layer (SPL)                                       |
+    | [io.github.qishr.cascara.common.text](io/github/qishr/cascara/common/text/index.md)                                                       |                                                                            |
     | [io.github.qishr.cascara.common.trackable](io/github/qishr/cascara/common/trackable/index.md)                                             |                                                                            |
     | [io.github.qishr.cascara.common.trackable.property](io/github/qishr/cascara/common/trackable/property/index.md)                           |                                                                            |
     | [io.github.qishr.cascara.common.trackable.tracker](io/github/qishr/cascara/common/trackable/tracker/index.md)                             |                                                                            |
@@ -59,12 +59,12 @@ Cascara common APIs and utilities.
 
 === "Requires"
 
-    | Module                                                                                                                        | Description |
-    |-------------------------------------------------------------------------------------------------------------------------------|-------------|
-    | [java.base](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/module-summary.html)                                 |             |
-    | [java.management](https://docs.oracle.com/en/java/javase/24/docs/api/java.management/module-summary.html)                     |             |
-    | [jdk.unsupported](https://docs.oracle.com/en/java/javase/24/docs/api/jdk.unsupported/module-summary.html)                     |             |
-    | [cascara.common.annotation](https://docs.oracle.com/en/java/javase/24/docs/api/cascara.common.annotation/module-summary.html) |             |
+    | Module                                                                                                    | Description                        |
+    |-----------------------------------------------------------------------------------------------------------|------------------------------------|
+    | [java.base](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/module-summary.html)             |                                    |
+    | [java.management](https://docs.oracle.com/en/java/javase/24/docs/api/java.management/module-summary.html) |                                    |
+    | [jdk.unsupported](https://docs.oracle.com/en/java/javase/24/docs/api/jdk.unsupported/module-summary.html) |                                    |
+    | [cascara.common.annotation](../cascara.common.annotation/index.md)                                        | Cascara common APIs and utilities. |
 
 
 === "Opens"

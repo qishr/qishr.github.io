@@ -20,8 +20,9 @@ All Implemented Interfaces:<br/>
 | Enum Constant                                                   | Description |
 |-----------------------------------------------------------------|-------------|
 | [CONFIGURATION_ERROR](#configuration_error)                     |             |
-| [NOT_A_SERVICE_PROVIDER](#not_a_service_provider)               |             |
+| [SET_POLICY_NOT_ALLOWED](#set_policy_not_allowed)               |             |
 | [FAILED_TO_REGISTER_MODULE](#failed_to_register_module)         |             |
+| [NOT_A_SERVICE_PROVIDER](#not_a_service_provider)               |             |
 | [NOARGS_CONSTRUCTOR_REQUIRED](#noargs_constructor_required)     |             |
 | [FAILED_TO_INSTANTIATE_CLASS](#failed_to_instantiate_class)     |             |
 | [CLASS_NOT_FOUND](#class_not_found)                             |             |
@@ -58,9 +59,9 @@ public static final  CONFIGURATION_ERROR
 
 ---
 
-### NOT_A_SERVICE_PROVIDER
+### SET_POLICY_NOT_ALLOWED
 
-public static final  NOT_A_SERVICE_PROVIDER
+public static final  SET_POLICY_NOT_ALLOWED
 
 
 
@@ -70,6 +71,15 @@ public static final  NOT_A_SERVICE_PROVIDER
 ### FAILED_TO_REGISTER_MODULE
 
 public static final  FAILED_TO_REGISTER_MODULE
+
+
+
+
+---
+
+### NOT_A_SERVICE_PROVIDER
+
+public static final  NOT_A_SERVICE_PROVIDER
 
 
 

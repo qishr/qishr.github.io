@@ -13,101 +13,149 @@ All Implemented Interfaces:<br/>
 <span style="font-family: monospace; font-size: 80%;">public final class __RgbaColor__</span>
 
 
-## Field Summary
-
-| Modifier and Type | Field           | Description |
-|-------------------|-----------------|-------------|
-| public double     | [alpha](#alpha) |             |
-| public double     | [blue](#blue)   |             |
-| public double     | [green](#green) |             |
-| public double     | [red](#red)     |             |
-
-
-
 ## Constructor Summary
 
 | Constructor                                                    | Description |
 |----------------------------------------------------------------|-------------|
-| RgbaColor(double red, double green, double blue, double alpha) |             |
+| RgbaColor(int red, int green, int blue)                        |             |
 | RgbaColor(int red, int green, int blue, double alpha)          |             |
+| RgbaColor(double red, double green, double blue)               |             |
+| RgbaColor(double red, double green, double blue, double alpha) |             |
 
 
 
 ## Method Summary
 
-| Modifier and Type                                                                                   | Method                                                                                                                             | Description |
-|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public static [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)      | [from](#from)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) hexColor)               |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setHexColor](#sethexcolor)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) hexColor) |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toString](#tostring)()                                                                                                            |             |
-| public double                                                                                       | [getRed](#getred)()                                                                                                                |             |
-| public double                                                                                       | [getGreen](#getgreen)()                                                                                                            |             |
-| public double                                                                                       | [getBlue](#getblue)()                                                                                                              |             |
-| public double                                                                                       | [getAlpha](#getalpha)()                                                                                                            |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setRed](#setred)(double red)                                                                                                      |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setGreen](#setgreen)(double green)                                                                                                |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setBlue](#setblue)(double blue)                                                                                                   |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setAlpha](#setalpha)(double alpha)                                                                                                |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [brighter](#brighter)()                                                                                                            |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [saturate](#saturate)()                                                                                                            |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [deriveColor](#derivecolor)(double hueShift, double saturationFactor, double brightnessFactor, double opacityFactor)               |             |
-| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [duplicate](#duplicate)()                                                                                                          |             |
+| Modifier and Type                                                                                   | Method                                                                                                                | Description |
+|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------|
+| public int                                                                                          | [getRed](#getred)()                                                                                                   |             |
+| public int                                                                                          | [getGreen](#getgreen)()                                                                                               |             |
+| public int                                                                                          | [getBlue](#getblue)()                                                                                                 |             |
+| public double                                                                                       | [getAlpha](#getalpha)()                                                                                               |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setRed](#setred)(int red)                                                                                            |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setGreen](#setgreen)(int green)                                                                                      |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setBlue](#setblue)(int blue)                                                                                         |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [setAlpha](#setalpha)(double alpha)                                                                                   |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [duplicate](#duplicate)()                                                                                             |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [toRgbaColor](#torgbacolor)()                                                                                         |             |
+| public boolean                                                                                      | [equals](#equals)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) other) |             |
+| public int                                                                                          | [hashCode](#hashcode)()                                                                                               |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toString](#tostring)()                                                                                               |             |
 
-
-
-## Field Details
-
-### alpha
-
-<span style="font-family: monospace; font-size: 80%;">public double __alpha__</span>
-
-
-
-
----
-
-### blue
-
-<span style="font-family: monospace; font-size: 80%;">public double __blue__</span>
-
-
-
-
----
-
-### green
-
-<span style="font-family: monospace; font-size: 80%;">public double __green__</span>
-
-
-
-
----
-
-### red
-
-<span style="font-family: monospace; font-size: 80%;">public double __red__</span>
-
-
-
-
----
 
 
 ## Method Details
 
-### from
+### getRed
 
-<span style="font-family: monospace; font-size: 80%;">public static [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __from__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) hexColor)</span>
+<span style="font-family: monospace; font-size: 80%;">public int __getRed__()</span>
 
 
 
 
 ---
 
-### setHexColor
+### getGreen
 
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setHexColor__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) hexColor)</span>
+<span style="font-family: monospace; font-size: 80%;">public int __getGreen__()</span>
+
+
+
+
+---
+
+### getBlue
+
+<span style="font-family: monospace; font-size: 80%;">public int __getBlue__()</span>
+
+
+
+
+---
+
+### getAlpha
+
+<span style="font-family: monospace; font-size: 80%;">public double __getAlpha__()</span>
+
+
+
+
+---
+
+### setRed
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setRed__(int red)</span>
+
+
+
+
+---
+
+### setGreen
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setGreen__(int green)</span>
+
+
+
+
+---
+
+### setBlue
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setBlue__(int blue)</span>
+
+
+
+
+---
+
+### setAlpha
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setAlpha__(double alpha)</span>
+
+
+
+
+---
+
+### duplicate
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __duplicate__()</span>
+
+
+
+**Specified By:**
+
+[Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)
+
+
+---
+
+### toRgbaColor
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __toRgbaColor__()</span>
+
+
+
+**Specified By:**
+
+[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
+
+
+---
+
+### equals
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __equals__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) other)</span>
+
+
+
+
+---
+
+### hashCode
+
+<span style="font-family: monospace; font-size: 80%;">public int __hashCode__()</span>
 
 
 
@@ -123,138 +171,6 @@ All Implemented Interfaces:<br/>
 **Specified By:**
 
 [ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### getRed
-
-<span style="font-family: monospace; font-size: 80%;">public double __getRed__()</span>
-
-
-
-
----
-
-### getGreen
-
-<span style="font-family: monospace; font-size: 80%;">public double __getGreen__()</span>
-
-
-
-
----
-
-### getBlue
-
-<span style="font-family: monospace; font-size: 80%;">public double __getBlue__()</span>
-
-
-
-
----
-
-### getAlpha
-
-<span style="font-family: monospace; font-size: 80%;">public double __getAlpha__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### setRed
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setRed__(double red)</span>
-
-
-
-
----
-
-### setGreen
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setGreen__(double green)</span>
-
-
-
-
----
-
-### setBlue
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setBlue__(double blue)</span>
-
-
-
-
----
-
-### setAlpha
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __setAlpha__(double alpha)</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### brighter
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __brighter__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### saturate
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __saturate__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### deriveColor
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __deriveColor__(double hueShift, double saturationFactor, double brightnessFactor, double opacityFactor)</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### duplicate
-
-<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __duplicate__()</span>
-
-
-
-**Specified By:**
-
-[Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)
 
 
 ---

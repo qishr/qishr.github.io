@@ -17,14 +17,17 @@ All Implemented Interfaces:<br/>
 
 ##Enum Constants
 
-| Enum Constant                                 | Description |
-|-----------------------------------------------|-------------|
-| [INVALID_COLOR_FORMAT](#invalid_color_format) |             |
-| [INVALID_RGBA_FORMAT](#invalid_rgba_format)   |             |
-| [INVALID_Hsba_FORMAT](#invalid_hsba_format)   |             |
-| [RED_RANGE](#red_range)                       |             |
-| [GREEN_RANGE](#green_range)                   |             |
-| [BLUE_RANGE](#blue_range)                     |             |
+| Enum Constant                                       | Description |
+|-----------------------------------------------------|-------------|
+| [UNSUPPORTED_COLOR_CLASS](#unsupported_color_class) |             |
+| [INVALID_COLOR_FORMAT](#invalid_color_format)       |             |
+| [INVALID_RGBA_FORMAT](#invalid_rgba_format)         |             |
+| [INVALID_Hsba_FORMAT](#invalid_hsba_format)         |             |
+| [INVALID_RED](#invalid_red)                         |             |
+| [INVALID_GREEN](#invalid_green)                     |             |
+| [INVALID_BLUE](#invalid_blue)                       |             |
+| [INVALID_SATURATION](#invalid_saturation)           |             |
+| [INVALID_BRIGHTNESS](#invalid_brightness)           |             |
 
 
 
@@ -40,6 +43,15 @@ All Implemented Interfaces:<br/>
 
 
 ## Enum Constant Details
+
+### UNSUPPORTED_COLOR_CLASS
+
+public static final  UNSUPPORTED_COLOR_CLASS
+
+
+
+
+---
 
 ### INVALID_COLOR_FORMAT
 
@@ -68,27 +80,45 @@ public static final  INVALID_Hsba_FORMAT
 
 ---
 
-### RED_RANGE
+### INVALID_RED
 
-public static final  RED_RANGE
-
-
-
-
----
-
-### GREEN_RANGE
-
-public static final  GREEN_RANGE
+public static final  INVALID_RED
 
 
 
 
 ---
 
-### BLUE_RANGE
+### INVALID_GREEN
 
-public static final  BLUE_RANGE
+public static final  INVALID_GREEN
+
+
+
+
+---
+
+### INVALID_BLUE
+
+public static final  INVALID_BLUE
+
+
+
+
+---
+
+### INVALID_SATURATION
+
+public static final  INVALID_SATURATION
+
+
+
+
+---
+
+### INVALID_BRIGHTNESS
+
+public static final  INVALID_BRIGHTNESS
 
 
 
