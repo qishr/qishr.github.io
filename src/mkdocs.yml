@@ -96,6 +96,10 @@ nav:
       - Overview: cascara/overview/index.md
       - Configuration: cascara/configuration/index.md
       - Diagnostics: cascara/diagnostics/index.md
+      - Colors:
+          - Overview: cascara/color/index.md
+          - ANSI 256 Color Lerp: cascara/color/ansi-256-color-lerp.md
+          - Serializing Colors: cascara/color/serializing-colors.md
       - File Formats:
           - Overview: cascara/file-formats/index.md
           - CT: cascara/language-processors/ct/index.md
@@ -111,6 +115,7 @@ nav:
       - Building from Source: cascara/getting-started/building-from-source.md
   - Language Processors Collection:
       - Overview: cascara/language-processors/index.md
+      - Serializer: cascara/language-processors/serializer/index.md
       - Cascara YAML:
           - Overview: cascara/language-processors/yaml/index.md
           - Performance Comparison: cascara/language-processors/yaml/performance-comparison.md

@@ -2,7 +2,7 @@ Package [io.github.qishr.cascara.common.data](index.md)
 
 # Interface TreeData
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.data.TreeData<br/>
+        io.github.qishr.cascara.common.util.TreeData<br/>
 <br/>
 All Implemented Interfaces:<br/>
     [TreeNode](../../../../../../io/github/qishr/cascara/common/data/TreeNode.md)<T>, [TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)

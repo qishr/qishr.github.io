@@ -2,7 +2,7 @@ Package [io.github.qishr.cascara.common.data](index.md)
 
 # Interface TabularData
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.data.TabularData<br/>
+        io.github.qishr.cascara.common.util.TabularData<br/>
 <br/>
 All Known Implementing Classes:<br/>
     [TreeData](../../../../../../io/github/qishr/cascara/common/data/TreeData.md), [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md), [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md), [ObservableTableData](../../../../../../../cascara.ui/io/github/qishr/cascara/ui/api/data/ObservableTableData.md)

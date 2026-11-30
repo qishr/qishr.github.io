@@ -9,6 +9,16 @@
 					"label": ""
 				}
 			]
+		},
+		{
+			"path": "src/docs/cascara/diagnostics/index.md",
+			"bookmarks": [
+				{
+					"line": 75,
+					"column": 57,
+					"label": ""
+				}
+			]
 		}
 	]
 }

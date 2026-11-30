@@ -2,7 +2,7 @@ Package [io.github.qishr.cascara.common.data](index.md)
 
 # Class TextualTree
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.data.TextualTree<br/>
+        io.github.qishr.cascara.common.text.TextualTree<br/>
 <br/>
 
 ----

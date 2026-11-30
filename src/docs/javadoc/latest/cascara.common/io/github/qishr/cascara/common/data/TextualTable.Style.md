@@ -2,10 +2,10 @@ Package [io.github.qishr.cascara.common.data](index.md)
 
 # Interface Style
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.data.TextualTable.Style<br/>
+        io.github.qishr.cascara.common.text.TextualTable.Style<br/>
 <br/>
 Enclosing Class:<br/>
-    [io.github.qishr.cascara.common.data.TextualTable](../../../../../../io/github/qishr/cascara/common/data/TextualTable.md)
+    [io.github.qishr.cascara.common.text.TextualTable](../../../../../../io/github/qishr/cascara/common/data/TextualTable.md)
 
 
 ----

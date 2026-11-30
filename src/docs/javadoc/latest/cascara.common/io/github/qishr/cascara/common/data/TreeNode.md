@@ -2,7 +2,7 @@ Package [io.github.qishr.cascara.common.data](index.md)
 
 # Interface TreeNode
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.data.TreeNode<br/>
+        io.github.qishr.cascara.common.util.TreeNode<br/>
 <br/>
 All Known Implementing Classes:<br/>
     [TreeData](../../../../../../io/github/qishr/cascara/common/data/TreeData.md), [SPL](../../../../../../io/github/qishr/cascara/common/service/SPL.md)
