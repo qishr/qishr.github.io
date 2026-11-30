@@ -9,23 +9,39 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://qishr.github.io/cascara/color/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://qishr.github.io/cascara/color/ansi-256-color-lerp/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://qishr.github.io/cascara/color/serializing-colors/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
          <loc>https://qishr.github.io/cascara/configuration/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+         <loc>https://qishr.github.io/cascara/develop/building-additional-modules/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/develop/building-core-modules/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/develop/gradle-plugins/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://qishr.github.io/cascara/diagnostics/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/examples/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/examples/color/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/examples/color/ansi-256-color-lerp/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/examples/color/serializing-colors/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -42,14 +58,6 @@
     </url>
     <url>
          <loc>https://qishr.github.io/cascara/getting-started/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://qishr.github.io/cascara/getting-started/building-from-source/additional-modules/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://qishr.github.io/cascara/getting-started/building-from-source/core-modules/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
