@@ -33,8 +33,8 @@ CT supports:
 
 ```groovy
 dependencies {
-    implementation "io.github.qishr:cascara-common:1.1.13"
-    implementation "io.github.qishr:cascara-lang-ct:0.10.0"
+    implementation "io.github.qishr:cascara-common:1.1.22"
+    implementation "io.github.qishr:cascara-lang-ct:0.1.1"
 }
 ```
 

@@ -17,7 +17,7 @@ The relevant parts of cascara-retro-theme's `build.gradle` are:
 ```groovy
 plugins {
     id 'base'
-    id 'io.github.qishr.cascara-gradle-plugins.ct' version '0.1.0'
+    id 'io.github.qishr.cascara-gradle-plugins.ct' version '0.1.1'
 }
 ```
 
