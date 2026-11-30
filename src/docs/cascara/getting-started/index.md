@@ -2,7 +2,7 @@
 
 *Cascara* is available in the [Maven Central](https://mvnrepository.com/artifact/io.github.qishr) repository.
 
-The source code is hosted on [GitHub](https://github.com/qishr/).
+The source code is hosted on [GitHub](https://github.com/qishr/). See [building from source](../develop/building-from-source/core-modules.md) for more information.
 
 *Cascara* is open source, and is licensed under the GPL v3 license, with a *Special Runtime Exception* allowing the binary JARs published on Maven Central to be linked and distributed with commercial applications.
 

@@ -24,33 +24,12 @@ This script builds the modules in the correct order:
 
 ### Gradle Plugins
 
-These Gradle plugins are required by every Cascara module.
+The following Gradle plugins are required for building Cascara modules:
 
-#### Shared Conventions
+- `io.github.qishr.cascara.conventions`
+- `io.github.qishr.cascara.publish`
 
-`io.github.qishr.cascara.conventions`
-
-Shared conventions for both library and app building.
-
-- Configures JDK version
-- Compiler arguments
-- Assigning archive name
-- JAR manifest configuration
-- JAR signing
-- Populating `build/modulepath`
-- Test logging
-- Jacoco coverage reporting
-
-#### Publishing Conventions
-
-`io.github.qishr.cascara.publish`
-
-Shared conventions for locally publishing Cascara modules.
-
-- Publishing to Maven Local
-- Signing artifacts
-- Configuring POM
-
+For more information see [Gradle Plugins](gradle-plugins.md).
 
 ### Build Order
 

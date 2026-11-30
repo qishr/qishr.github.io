@@ -5,7 +5,7 @@
 - Gradle 9.0 or later is required.
 - JDK 21+ or later is required.
 - For **cascara-ui**, JDK 25 and JavaFX are required.
-- [Cascara core modules](core-modules.md)
+- [Cascara core modules](building-core-modules.md)
 
 ## Obtaining the Source Code
 
