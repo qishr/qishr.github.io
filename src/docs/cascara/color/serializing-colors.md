@@ -3,6 +3,6 @@
 ## PaletteJSON
 
 ```java
---8<-- "examples/schema/ValidatePaletteJson.java"
+--8<-- "examples/schema/palettejson/ValidatePaletteJson.java"
 ```
 
