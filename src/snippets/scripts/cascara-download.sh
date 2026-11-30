@@ -1,0 +1,12 @@
+git clone https://github.com/qishr/cascara-common-annotation.git
+git clone https://github.com/qishr/cascara-common.git
+git clone https://github.com/qishr/cascara-common-io.git
+git clone https://github.com/qishr/cascara-format-vsix.git
+git clone https://github.com/qishr/cascara-lang-json.git
+git clone https://github.com/qishr/cascara-lang-yaml.git
+git clone https://github.com/qishr/cascara-lang-xml.git
+git clone https://github.com/qishr/cascara-lang-ct.git
+git clone https://github.com/qishr/cascara-logging-log4j.git
+git clone https://github.com/qishr/cascara-schema.git
+git clone https://github.com/qishr/cascara-test-common-junit.git
+git clone https://github.com/qishr/cascara-ui.git

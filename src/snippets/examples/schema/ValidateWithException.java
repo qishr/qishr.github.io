@@ -1,7 +1,7 @@
 public class ValidateWithException {
     public static void main(String args[]) throws IOException {
         // Tell IOUtils to use this class when reading resources
-        IOUtils.setResourceProvider(UriScheme.RES, new ResResourceProvider(AgnosticValidationExample.class));
+        IOUtils.setResourceProvider(UriScheme.RES, new ResResourceProvider(GenericValidationExample.class));
 
         try {
             // Validate valid JSON

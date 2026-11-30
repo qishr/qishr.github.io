@@ -6,4 +6,5 @@ dependencies {
     implementation "io.github.qishr:cascara-lang-xml:0.16.1"
     implementation "io.github.qishr:cascara-lang-yaml:0.16.1"
     implementation "io.github.qishr:cascara-schema:0.16.1"
+    implementation project(':examples:common')
 }
