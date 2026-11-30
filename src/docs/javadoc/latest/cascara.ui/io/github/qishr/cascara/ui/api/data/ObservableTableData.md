@@ -5,7 +5,7 @@ Package [io.github.qishr.cascara.ui.api.data](index.md)
         io.github.qishr.cascara.ui.api.data.ObservableTableData<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [TabularData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/data/TabularData.md)
+    [TabularData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/util/TabularData.md)
 
 All Known Implementing Classes:<br/>
     [ObservableTreeData](../../../../../../../io/github/qishr/cascara/ui/api/data/ObservableTreeData.md)

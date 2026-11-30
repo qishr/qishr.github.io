@@ -35,9 +35,11 @@ All Known Implementing Classes:<br/>
 | public abstract [MapAstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/MapAstNode.md)           | [getMap](#getmap)(int i)           |             |
 | public abstract [ScalarAstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)     | [getScalar](#getscalar)(int i)     |             |
 | public default [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)        | [getString](#getstring)(int i)     |             |
-| public default int                                                                                                 | [getInteger](#getinteger)(int i)   |             |
+| public default int                                                                                                 | [getInt](#getint)(int i)           |             |
 | public default long                                                                                                | [getLong](#getlong)(int i)         |             |
-| public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html)        | [getDouble](#getdouble)(int i)     |             |
+| public default double                                                                                              | [getDouble](#getdouble)(int i)     |             |
+| public default long                                                                                                | [getInteger](#getinteger)(int i)   |             |
+| public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html)        | [getNumber](#getnumber)(int i)     |             |
 | public default boolean                                                                                             | [getBoolean](#getboolean)(int i)   |             |
 
 
@@ -183,9 +185,9 @@ All Known Implementing Classes:<br/>
 
 ---
 
-### getInteger
+### getInt
 
-<span style="font-family: monospace; font-size: 80%;">public default int __getInteger__(int i)</span>
+<span style="font-family: monospace; font-size: 80%;">public default int __getInt__(int i)</span>
 
 
 
@@ -203,7 +205,25 @@ All Known Implementing Classes:<br/>
 
 ### getDouble
 
-<span style="font-family: monospace; font-size: 80%;">public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) __getDouble__(int i)</span>
+<span style="font-family: monospace; font-size: 80%;">public default double __getDouble__(int i)</span>
+
+
+
+
+---
+
+### getInteger
+
+<span style="font-family: monospace; font-size: 80%;">public default long __getInteger__(int i)</span>
+
+
+
+
+---
+
+### getNumber
+
+<span style="font-family: monospace; font-size: 80%;">public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) __getNumber__(int i)</span>
 
 
 

@@ -42,8 +42,8 @@ All Implemented Interfaces:<br/>
 | public [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)                     | [getPrimitive](#getprimitive)()                                                                                                                    | Returns the dialect-aware JVM value (cached).                                                          |
 | public [ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md) | [setPrimitive](#setprimitive)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmValue)               |                                                                                                        |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)                     | [asString](#asstring)()                                                                                                                            | Returns the logical clean text value, stripped of outer formatting and escape markers.                 |
-| public int                                                                                                              | [asInteger](#asinteger)()                                                                                                                          |                                                                                                        |
-| public int                                                                                                              | [asInteger](#asinteger)(int defaultValue)                                                                                                          |                                                                                                        |
+| public int                                                                                                              | [asInt](#asint)()                                                                                                                                  |                                                                                                        |
+| public int                                                                                                              | [asInt](#asint)(int defaultValue)                                                                                                                  |                                                                                                        |
 | public double                                                                                                           | [asDouble](#asdouble)()                                                                                                                            |                                                                                                        |
 | public double                                                                                                           | [asDouble](#asdouble)(double defaultValue)                                                                                                         |                                                                                                        |
 | public boolean                                                                                                          | [asBoolean](#asboolean)()                                                                                                                          |                                                                                                        |
@@ -166,9 +166,9 @@ Returns the logical clean text value, stripped of outer formatting and escape ma
 
 ---
 
-### asInteger
+### asInt
 
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__()</span>
+<span style="font-family: monospace; font-size: 80%;">public int __asInt__()</span>
 
 
 
@@ -179,9 +179,9 @@ Returns the logical clean text value, stripped of outer formatting and escape ma
 
 ---
 
-### asInteger
+### asInt
 
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__(int defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public int __asInt__(int defaultValue)</span>
 
 
 

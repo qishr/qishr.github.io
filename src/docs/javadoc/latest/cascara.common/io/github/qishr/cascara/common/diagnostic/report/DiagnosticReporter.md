@@ -63,7 +63,8 @@ Sets the level of output when logging directly to the console.
 
 ### setLineConsumer
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __setLineConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)> logger)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __setLineConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)> logger)</span>
 
 
 
@@ -76,7 +77,8 @@ Sets the level of output when logging directly to the console.
 
 ### addDiagnosticConsumer
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __addDiagnosticConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __addDiagnosticConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
 
 Registers a consumer to receive all diagnostics processed by this reporter.This includes debugging info, trace states, warnings, and error diagnostics.
 
@@ -89,7 +91,8 @@ Registers a consumer to receive all diagnostics processed by this reporter.This 
 
 ### removeDiagnosticConsumer
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __removeDiagnosticConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __removeDiagnosticConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
 
 Unregisters a consumer of diagnostic reports.
 
@@ -102,7 +105,8 @@ Unregisters a consumer of diagnostic reports.
 
 ### setProblemConsumer
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __setProblemConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public abstract [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __setProblemConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md)> consumer)</span>
 
 Registers a consumer to receive only problem-level diagnostics.This collector is filtered to intercept only `Level.WARN` and `Level.ERROR` items.
 

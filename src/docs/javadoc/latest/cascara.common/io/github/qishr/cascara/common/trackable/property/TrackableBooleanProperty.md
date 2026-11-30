@@ -9,7 +9,8 @@ Package [io.github.qishr.cascara.common.trackable.property](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __TrackableBooleanProperty__<br/>extends [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)<[Boolean](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Boolean.html)>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public class __TrackableBooleanProperty__<br/>extends [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)<[Boolean](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Boolean.html)>
 </span>
 
 
@@ -28,13 +29,13 @@ Package [io.github.qishr.cascara.common.trackable.property](index.md)
 | public void       | [setValue](#setvalue)([Boolean](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Boolean.html) v) |             |
 
 
-### Methods inherited from [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)
-
-addTracker, removeInvalidationTracker, getOwner, invalidate, setOwner, setDeclaredProperty, setValue, isDeclaredProperty, removeTracker, setMediaType, setName, addInvalidationTracker, getMediaType
-
 ### Methods inherited from [Property](../../../../../../../io/github/qishr/cascara/common/property/Property.md)
 
 asLong, asBoolean, asString, duplicate, getName, getValues, asDouble, asInteger, asDouble, asBoolean, asInteger, isEmpty, getValue, toString, getValue, setPrimitiveType, getString, asLong, getPrimitiveType, copyFrom, getValuesMap
+
+### Methods inherited from [TrackableProperty](../../../../../../../io/github/qishr/cascara/common/trackable/property/TrackableProperty.md)
+
+addTracker, removeInvalidationTracker, getOwner, invalidate, setOwner, setDeclaredProperty, setValue, isDeclaredProperty, removeTracker, setMediaType, setName, addInvalidationTracker, getMediaType
 
 
 ## Method Details

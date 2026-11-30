@@ -30,7 +30,8 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">public static [I18nConfig](../../../../../../io/github/qishr/cascara/common/i18n/I18nConfig.md) __get__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public static [I18nConfig](../../../../../../io/github/qishr/cascara/common/i18n/I18nConfig.md) __get__()</span>
 
 
 
@@ -39,7 +40,8 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ### getLocale
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getLocale__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getLocale__()</span>
 
 
 

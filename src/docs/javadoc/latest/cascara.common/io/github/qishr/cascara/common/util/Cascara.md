@@ -102,7 +102,8 @@ ensureInitialized, get, get, get, getAllSettings, getAppliedSettings, setFileSys
 
 ### getHomePath
 
-<span style="font-family: monospace; font-size: 80%;">public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getHomePath__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getHomePath__()</span>
 
 
 
@@ -138,7 +139,8 @@ The path of the schema store irectory.
 
 ### getSplPropertiesPath
 
-<span style="font-family: monospace; font-size: 80%;">public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getSplPropertiesPath__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getSplPropertiesPath__()</span>
 
 The path of the properties file containing definitions of default or preferred service providers
 If this file is empty, or if a service is not listed in it, when a provider is requested the
@@ -162,7 +164,8 @@ first  matching provider will be returned by SPL.
 
 ### getModulePath
 
-<span style="font-family: monospace; font-size: 80%;">public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getModulePath__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getModulePath__()</span>
 
 
 
@@ -171,7 +174,8 @@ first  matching provider will be returned by SPL.
 
 ### getActiveVersionPath
 
-<span style="font-family: monospace; font-size: 80%;">public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getActiveVersionPath__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) __getActiveVersionPath__()</span>
 
 
 
@@ -207,7 +211,8 @@ first  matching provider will be returned by SPL.
 
 ### getActiveVersionString
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getActiveVersionString__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getActiveVersionString__()</span>
 
 
 

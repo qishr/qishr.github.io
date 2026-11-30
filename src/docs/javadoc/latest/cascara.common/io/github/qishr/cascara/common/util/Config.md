@@ -10,7 +10,8 @@ Direct Known Subtypes:<br/>
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public abstract class __Config__</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Beta<br/>
+public abstract class __Config__</span>
 
 
 ## Nested Class Summary

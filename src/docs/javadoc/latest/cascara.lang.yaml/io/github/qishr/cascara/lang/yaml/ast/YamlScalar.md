@@ -48,11 +48,6 @@ Represents a leaf node in the YAML AST containing a single scalar value.
 | public [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)                 | [getPrimitive](#getprimitive)()                                                                                                                                                                                                 | Returns the dialect-aware JVM value (cached).                                                                                                                     |
 | public [YamlScalar](../../../../../../../io/github/qishr/cascara/lang/yaml/ast/YamlScalar.md)                       | [setPrimitive](#setprimitive)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmValue)                                                                                            |                                                                                                                                                                   |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)                 | [asString](#asstring)()                                                                                                                                                                                                         |                                                                                                                                                                   |
-| public int                                                                                                          | [asInteger](#asinteger)()                                                                                                                                                                                                       |                                                                                                                                                                   |
-| public int                                                                                                          | [asInteger](#asinteger)(int defaultValue)                                                                                                                                                                                       |                                                                                                                                                                   |
-| public double                                                                                                       | [asDouble](#asdouble)()                                                                                                                                                                                                         |                                                                                                                                                                   |
-| public double                                                                                                       | [asDouble](#asdouble)(double defaultValue)                                                                                                                                                                                      |                                                                                                                                                                   |
-| public boolean                                                                                                      | [asBoolean](#asboolean)()                                                                                                                                                                                                       | Returns the boolean value of the scalar, if there is one, otherwise results false.                                                                                |
 | public boolean                                                                                                      | [asBoolean](#asboolean)(boolean defaultValue)                                                                                                                                                                                   | Returns the boolean value of the scalar, if there is one, otherwise the specified default is returned.                                                            |
 | public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)                     | [getChildren](#getchildren)()                                                                                                                                                                                                   |   Implementation-specific nodes must return their constituent children. For example, a Map node returns its entries. Scalars are leaf nodes and have no children. |
 | public void                                                                                                         | [accept](#accept)([YamlVisitor](../../../../../../../io/github/qishr/cascara/lang/yaml/util/YamlVisitor.md) visitor)                                                                                                            |                                                                                                                                                                   |
@@ -222,71 +217,6 @@ Returns the dialect-aware JVM value (cached).
 <span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __asString__()</span>
 
 
-
-**Specified By:**
-
-[ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)
-
-
----
-
-### asInteger
-
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__()</span>
-
-
-
-**Specified By:**
-
-[ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)
-
-
----
-
-### asInteger
-
-<span style="font-family: monospace; font-size: 80%;">public int __asInteger__(int defaultValue)</span>
-
-
-
-**Specified By:**
-
-[ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)
-
-
----
-
-### asDouble
-
-<span style="font-family: monospace; font-size: 80%;">public double __asDouble__()</span>
-
-
-
-**Specified By:**
-
-[ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)
-
-
----
-
-### asDouble
-
-<span style="font-family: monospace; font-size: 80%;">public double __asDouble__(double defaultValue)</span>
-
-
-
-**Specified By:**
-
-[ScalarAstNode](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/ast/ScalarAstNode.md)
-
-
----
-
-### asBoolean
-
-<span style="font-family: monospace; font-size: 80%;">public boolean __asBoolean__()</span>
-
-Returns the boolean value of the scalar, if there is one, otherwise results false.
 
 **Specified By:**
 

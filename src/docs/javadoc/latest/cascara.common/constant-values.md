@@ -1,8 +1,6 @@
 # Constant Field Values
 | Modifier and Type                                                                                                           | Constant Field              | Value                                                                    |
 |-----------------------------------------------------------------------------------------------------------------------------|-----------------------------|--------------------------------------------------------------------------|
-| public static final  double                                                                                                 | BRIGHTNESS_FACTOR           | 0.7                                                                      |
-| public static final  double                                                                                                 | SATURATION_FACTOR           | 0.7                                                                      |
 | public static final  int                                                                                                    | UNKNOWN_COORD               | -1                                                                       |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | SERIALIZATION_FORMAT        | application/json                                                         |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | SERIALIZATION_FORMAT        | application/json                                                         |
@@ -18,9 +16,6 @@
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | AUTOMATIC                   | System                                                                   |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | CONTENT_TYPE                | contentType                                                              |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | SCHEMA                      | https://qishr.github.io/schemas/spl-signature-policy.json                |
-| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_TYPE                | type                                                                     |
-| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_FORMAT              | format                                                                   |
-| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | ELLIPSIS                    | …                                                                        |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | VISIBLE_NULL                | ␀                                                                        |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | VISIBLE_BELL                | ␇                                                                        |
@@ -32,6 +27,11 @@
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | VISIBLE_SPACE               | ␣                                                                        |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | VISIBLE_DELETE              | ␡                                                                        |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | FILLED_UP_POINTING_TRIANGLE | ▲                                                                        |
+| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_TYPE                | type                                                                     |
+| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_FORMAT              | format                                                                   |
+| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
+| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_FORMAT              | format                                                                   |
+| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | MANIFEST_MF                 | META-INF/MANIFEST.MF                                                     |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | SCHEMA                      | cascara://core/schema-service/draft/cascara.common.io/content-type/1.0.0 |
 

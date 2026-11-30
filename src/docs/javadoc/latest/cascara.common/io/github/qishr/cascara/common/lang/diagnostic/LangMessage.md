@@ -35,6 +35,7 @@ All Implemented Interfaces:<br/>
 | [FAILED_DESERIALIZE_SCALAR_TO_NON_SCALAR](#failed_deserialize_scalar_to_non_scalar)             |             |
 | [FAILED_DESERIALIZE_SCALAR_TO_NON_SCALAR_NAMED](#failed_deserialize_scalar_to_non_scalar_named) |             |
 | [UNSUPPORTED_TYPE](#unsupported_type)                                                           |             |
+| [UNSUPPORTED_OPTIONAL_TYPE](#unsupported_optional_type)                                         |             |
 | [EXPECTED_SEQUENCE](#expected_sequence)                                                         |             |
 | [EXPECTED_SCALAR](#expected_scalar)                                                             |             |
 | [EXPECTED_SCALAR_NAMED](#expected_scalar_named)                                                 |             |
@@ -49,6 +50,9 @@ All Implemented Interfaces:<br/>
 | [AST_FACTORY_FAIL_KEY](#ast_factory_fail_key)                                                   |             |
 | [CONCURRENT_USE](#concurrent_use)                                                               |             |
 | [FIELD_NOT_ACCESSIBLE](#field_not_accessible)                                                   |             |
+| [NO_PRESENTATION_CLASS](#no_presentation_class)                                                 |             |
+| [NOT_ENUM_CONSTANT](#not_enum_constant)                                                         |             |
+| [NOT_ENUM](#not_enum)                                                                           |             |
 | [UNKNOWN_GENERIC_TYPE](#unknown_generic_type)                                                   |             |
 
 
@@ -210,6 +214,15 @@ public static final  UNSUPPORTED_TYPE
 
 ---
 
+### UNSUPPORTED_OPTIONAL_TYPE
+
+public static final  UNSUPPORTED_OPTIONAL_TYPE
+
+
+
+
+---
+
 ### EXPECTED_SEQUENCE
 
 public static final  EXPECTED_SEQUENCE
@@ -330,6 +343,33 @@ public static final  CONCURRENT_USE
 ### FIELD_NOT_ACCESSIBLE
 
 public static final  FIELD_NOT_ACCESSIBLE
+
+
+
+
+---
+
+### NO_PRESENTATION_CLASS
+
+public static final  NO_PRESENTATION_CLASS
+
+
+
+
+---
+
+### NOT_ENUM_CONSTANT
+
+public static final  NOT_ENUM_CONSTANT
+
+
+
+
+---
+
+### NOT_ENUM
+
+public static final  NOT_ENUM
 
 
 

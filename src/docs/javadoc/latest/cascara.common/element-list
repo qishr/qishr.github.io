@@ -1,6 +1,5 @@
 module:cascara.common
 io.github.qishr.cascara.common.color
-io.github.qishr.cascara.common.data
 io.github.qishr.cascara.common.diagnostic
 io.github.qishr.cascara.common.diagnostic.format
 io.github.qishr.cascara.common.diagnostic.log
@@ -36,6 +35,7 @@ io.github.qishr.cascara.common.security.policy
 io.github.qishr.cascara.common.security.verifier
 io.github.qishr.cascara.common.semver
 io.github.qishr.cascara.common.service
+io.github.qishr.cascara.common.text
 io.github.qishr.cascara.common.trackable
 io.github.qishr.cascara.common.trackable.property
 io.github.qishr.cascara.common.trackable.tracker

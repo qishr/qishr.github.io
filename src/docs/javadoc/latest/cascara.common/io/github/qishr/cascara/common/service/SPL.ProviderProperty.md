@@ -138,7 +138,8 @@ public static final  CONTENT_TYPE
 
 ### of
 
-<span style="font-family: monospace; font-size: 80%;">public static [ProviderProperty](../../../../../../io/github/qishr/cascara/common/service/SPL.ProviderProperty.md) __of__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) string)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public static [ProviderProperty](../../../../../../io/github/qishr/cascara/common/service/SPL.ProviderProperty.md) __of__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) string)</span>
 
 
 
@@ -147,7 +148,8 @@ public static final  CONTENT_TYPE
 
 ### asString
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __asString__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __asString__()</span>
 
 
 

@@ -46,6 +46,7 @@ move seamlessly between raw objects, structured ASTs, and the final string outpu
 | public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) | [setParser](#setparser)([AstParser](../../../../../../../io/github/qishr/cascara/common/lang/processor/AstParser.md)<N, ?, ?> parser)                                                                                                     |                                                                                            |
 | public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) | [setProviderFactoryEnabled](#setproviderfactoryenabled)(boolean b)                                                                                                                                                                        |                                                                                            |
 | public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) | [setHeuristicMatchEnabled](#setheuristicmatchenabled)(boolean b)                                                                                                                                                                          |                                                                                            |
+| public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) | [setTypeConfig](#settypeconfig)([TypeConfig](../../../../../../../io/github/qishr/cascara/common/type/TypeConfig.md) typeConfig)                                                                                                          |                                                                                            |
 | public abstract [AstParser](../../../../../../../io/github/qishr/cascara/common/lang/processor/AstParser.md)   | [getParser](#getparser)()                                                                                                                                                                                                                 |                                                                                            |
 
 
@@ -54,7 +55,8 @@ move seamlessly between raw objects, structured ASTs, and the final string outpu
 
 ### toString
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toString__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toString__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance)</span>
 
 Converts a Java Object directly into its textual representation,
 for example JSON or YAML.
@@ -106,7 +108,8 @@ Returns an AST representation of the provided object.
 
 ### fromString
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
 
 
 
@@ -129,7 +132,8 @@ A populated instance of the requested class.
 
 ### fromString
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
 
 
 
@@ -142,7 +146,8 @@ A populated instance of the requested class.
 
 ### fromReader
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromReader__([Reader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/Reader.html) reader, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromReader__([Reader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/Reader.html) reader, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
 
 
 
@@ -155,7 +160,8 @@ A populated instance of the requested class.
 
 ### fromReader
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromReader__([Reader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/Reader.html) reader, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromReader__([Reader](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/Reader.html) reader, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
 
 
 
@@ -168,7 +174,8 @@ A populated instance of the requested class.
 
 ### fromStream
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromStream__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) is, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromStream__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) is, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
 
 
 
@@ -181,7 +188,8 @@ A populated instance of the requested class.
 
 ### fromStream
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromStream__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) is, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromStream__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) is, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
 
 
 
@@ -194,7 +202,8 @@ A populated instance of the requested class.
 
 ### fromAst
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromAst__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) astNode, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromAst__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) astNode, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> jvmType)</span>
 
 Transforms an AST representation back into a specific Java type.
 
@@ -213,7 +222,8 @@ A populated instance of the requested class.
 
 ### fromAst
 
-<span style="font-family: monospace; font-size: 80%;">public abstract C __fromAst__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) astNode, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract C __fromAst__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) astNode, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)</span>
 
 
 
@@ -222,7 +232,8 @@ A populated instance of the requested class.
 
 ### registerTypeDescriptor
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __registerTypeDescriptor__([TypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/TypeDescriptor.md)<?> typeDescriptor)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __registerTypeDescriptor__([TypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/TypeDescriptor.md)<?> typeDescriptor)</span>
 
 
 
@@ -231,7 +242,8 @@ A populated instance of the requested class.
 
 ### setParser
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setParser__([AstParser](../../../../../../../io/github/qishr/cascara/common/lang/processor/AstParser.md)<N, ?, ?> parser)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setParser__([AstParser](../../../../../../../io/github/qishr/cascara/common/lang/processor/AstParser.md)<N, ?, ?> parser)</span>
 
 
 
@@ -240,7 +252,8 @@ A populated instance of the requested class.
 
 ### setProviderFactoryEnabled
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setProviderFactoryEnabled__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setProviderFactoryEnabled__(boolean b)</span>
 
 
 
@@ -249,7 +262,18 @@ A populated instance of the requested class.
 
 ### setHeuristicMatchEnabled
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setHeuristicMatchEnabled__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setHeuristicMatchEnabled__(boolean b)</span>
+
+
+
+
+---
+
+### setTypeConfig
+
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setTypeConfig__([TypeConfig](../../../../../../../io/github/qishr/cascara/common/type/TypeConfig.md) typeConfig)</span>
 
 
 

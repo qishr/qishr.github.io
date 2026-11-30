@@ -29,6 +29,7 @@ Package [io.github.qishr.cascara.common.service](index.md)
 | public boolean                                                                                      | [isDiscoveryEnabled](#isdiscoveryenabled)()                                                                                                             |             |
 | public boolean                                                                                      | [bootErrorsToConsole](#booterrorstoconsole)()                                                                                                           |             |
 | public boolean                                                                                      | [bootInfoToConsole](#bootinfotoconsole)()                                                                                                               |             |
+| public boolean                                                                                      | [allowApiOverride](#allowapioverride)()                                                                                                                 |             |
 | public boolean                                                                                      | [isVerifyEnabled](#isverifyenabled)()                                                                                                                   |             |
 | public boolean                                                                                      | [policyCheckExpiry](#policycheckexpiry)()                                                                                                               |             |
 | public boolean                                                                                      | [policyRequireSigned](#policyrequiresigned)()                                                                                                           |             |
@@ -46,7 +47,8 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">public static [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md) __get__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public static [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md) __get__()</span>
 
 
 
@@ -55,7 +57,8 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">public static [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md) __get__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) stream)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public static [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md) __get__([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) stream)</span>
 
 
 
@@ -83,6 +86,15 @@ ensureInitialized, get, get, get, getAllSettings, getPropertiesPath, getAppliedS
 ### bootInfoToConsole
 
 <span style="font-family: monospace; font-size: 80%;">public boolean __bootInfoToConsole__()</span>
+
+
+
+
+---
+
+### allowApiOverride
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __allowApiOverride__()</span>
 
 
 

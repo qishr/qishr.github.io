@@ -44,7 +44,8 @@ getLocalizableMessage, getLocalizedMessage, getMessage, getDetails
 
 ### getSignatureStatus
 
-<span style="font-family: monospace; font-size: 80%;">public [SignatureStatus](../../../../../../../io/github/qishr/cascara/common/security/policy/SignatureStatus.md) __getSignatureStatus__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [SignatureStatus](../../../../../../../io/github/qishr/cascara/common/security/policy/SignatureStatus.md) __getSignatureStatus__()</span>
 
 
 

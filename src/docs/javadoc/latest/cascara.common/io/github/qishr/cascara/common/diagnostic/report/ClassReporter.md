@@ -27,7 +27,7 @@ Direct Known Subtypes:<br/>
 
 ### Methods inherited from [AbstractReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/AbstractReporter.md)
 
-trace, reportsDebug, debug, reportsTrace, warnAt, error, warnAt, isProblem, addLogger, errorAt, errorAt, logLine, infoAt, reportAnyLevel, errorAt, warnAt, setLineConsumer, infoAt, error, errorAt, errorAt, warn, errorAt, assertApiOverrideEnabled, errorAt, errorAt, warnAt, infoAt, isConsoleOutputEnabled, getWriter, warn, getLevel, errorAt, log, isSilent, error, info, warnAt
+trace, reportsDebug, debug, reportsTrace, warnAt, error, warnAt, isProblem, addLogger, errorAt, errorAt, logLine, infoAt, reportAnyLevel, errorAt, warnAt, setLineConsumer, infoAt, error, errorAt, errorAt, warn, errorAt, assertApiOverrideEnabled, errorAt, errorAt, warnAt, infoAt, isConsoleOutputEnabled, getWriter, warn, getLevel, errorAt, log, removeLogger, isSilent, error, info, warnAt
 
 
 ## Method Details

@@ -10,7 +10,7 @@
     |-------------------------------------------------|-------------|
     | [AbstractTrackable](AbstractTrackable.md)       |             |
     | [Trackable](Trackable.md)                       |             |
-    | [TrackableArray](TrackableArray.md)             |             |
+    | [TrackableList](TrackableList.md)               |             |
     | [TrackableObject](TrackableObject.md)           |             |
     | [TrackableTabularData](TrackableTabularData.md) |             |
     | [TrackableValue](TrackableValue.md)             |             |
@@ -32,7 +32,7 @@
     | Class                                     | Description |
     |-------------------------------------------|-------------|
     | [AbstractTrackable](AbstractTrackable.md) |             |
-    | [TrackableArray](TrackableArray.md)       |             |
+    | [TrackableList](TrackableList.md)         |             |
     | [TrackableObject](TrackableObject.md)     |             |
     | [TrackingException](TrackingException.md) |             |
 

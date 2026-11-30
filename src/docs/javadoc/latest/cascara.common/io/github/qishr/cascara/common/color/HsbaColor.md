@@ -13,98 +13,36 @@ All Implemented Interfaces:<br/>
 <span style="font-family: monospace; font-size: 80%;">public final class __HsbaColor__</span>
 
 
-## Field Summary
-
-| Modifier and Type | Field                     | Description |
-|-------------------|---------------------------|-------------|
-| public double     | [alpha](#alpha)           |             |
-| public double     | [brightness](#brightness) |             |
-| public double     | [hue](#hue)               |             |
-| public double     | [saturation](#saturation) |             |
-
-
-
 ## Constructor Summary
 
 | Constructor                                                               | Description |
 |---------------------------------------------------------------------------|-------------|
+| HsbaColor(double hue, double saturation, double brightness)               |             |
 | HsbaColor(double hue, double saturation, double brightness, double alpha) |             |
 
 
 
 ## Method Summary
 
-| Modifier and Type                                                                                   | Method                                                                                                               | Description |
-|-----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------|
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toString](#tostring)()                                                                                              |             |
-| public double                                                                                       | [getHue](#gethue)()                                                                                                  |             |
-| public double                                                                                       | [getSaturation](#getsaturation)()                                                                                    |             |
-| public double                                                                                       | [getBrightness](#getbrightness)()                                                                                    |             |
-| public double                                                                                       | [getAlpha](#getalpha)()                                                                                              |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setHue](#sethue)(double hue)                                                                                        |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setSaturation](#setsaturation)(double saturation)                                                                   |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setBrightness](#setbrightness)(double brightness)                                                                   |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setAlpha](#setalpha)(double alpha)                                                                                  |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [brighter](#brighter)()                                                                                              |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [saturate](#saturate)()                                                                                              |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [deriveColor](#derivecolor)(double hueShift, double saturationFactor, double brightnessFactor, double opacityFactor) |             |
-| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [duplicate](#duplicate)()                                                                                            |             |
+| Modifier and Type                                                                                   | Method                                                                                                                | Description |
+|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------|
+| public double                                                                                       | [getHue](#gethue)()                                                                                                   |             |
+| public double                                                                                       | [getSaturation](#getsaturation)()                                                                                     |             |
+| public double                                                                                       | [getBrightness](#getbrightness)()                                                                                     |             |
+| public double                                                                                       | [getAlpha](#getalpha)()                                                                                               |             |
+| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setHue](#sethue)(double hue)                                                                                         |             |
+| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setSaturation](#setsaturation)(double saturation)                                                                    |             |
+| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setBrightness](#setbrightness)(double brightness)                                                                    |             |
+| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [setAlpha](#setalpha)(double alpha)                                                                                   |             |
+| public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md)             | [duplicate](#duplicate)()                                                                                             |             |
+| public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md)             | [toRgbaColor](#torgbacolor)()                                                                                         |             |
+| public boolean                                                                                      | [equals](#equals)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) other) |             |
+| public int                                                                                          | [hashCode](#hashcode)()                                                                                               |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toString](#tostring)()                                                                                               |             |
 
-
-
-## Field Details
-
-### alpha
-
-<span style="font-family: monospace; font-size: 80%;">public double __alpha__</span>
-
-
-
-
----
-
-### brightness
-
-<span style="font-family: monospace; font-size: 80%;">public double __brightness__</span>
-
-
-
-
----
-
-### hue
-
-<span style="font-family: monospace; font-size: 80%;">public double __hue__</span>
-
-
-
-
----
-
-### saturation
-
-<span style="font-family: monospace; font-size: 80%;">public double __saturation__</span>
-
-
-
-
----
 
 
 ## Method Details
-
-### toString
-
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toString__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
 
 ### getHue
 
@@ -138,10 +76,6 @@ All Implemented Interfaces:<br/>
 <span style="font-family: monospace; font-size: 80%;">public double __getAlpha__()</span>
 
 
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
 
 
 ---
@@ -179,49 +113,6 @@ All Implemented Interfaces:<br/>
 
 
 
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### brighter
-
-<span style="font-family: monospace; font-size: 80%;">public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md) __brighter__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### saturate
-
-<span style="font-family: monospace; font-size: 80%;">public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md) __saturate__()</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
-
----
-
-### deriveColor
-
-<span style="font-family: monospace; font-size: 80%;">public [HsbaColor](../../../../../../io/github/qishr/cascara/common/color/HsbaColor.md) __deriveColor__(double hueShift, double saturationFactor, double brightnessFactor, double opacityFactor)</span>
-
-
-
-**Specified By:**
-
-[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
-
 
 ---
 
@@ -234,6 +125,50 @@ All Implemented Interfaces:<br/>
 **Specified By:**
 
 [Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)
+
+
+---
+
+### toRgbaColor
+
+<span style="font-family: monospace; font-size: 80%;">public [RgbaColor](../../../../../../io/github/qishr/cascara/common/color/RgbaColor.md) __toRgbaColor__()</span>
+
+
+
+**Specified By:**
+
+[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
+
+
+---
+
+### equals
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __equals__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) other)</span>
+
+
+
+
+---
+
+### hashCode
+
+<span style="font-family: monospace; font-size: 80%;">public int __hashCode__()</span>
+
+
+
+
+---
+
+### toString
+
+<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toString__()</span>
+
+
+
+**Specified By:**
+
+[ColorPrimitive](../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)
 
 
 ---

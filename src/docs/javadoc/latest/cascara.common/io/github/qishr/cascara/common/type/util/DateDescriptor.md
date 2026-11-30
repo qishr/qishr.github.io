@@ -25,27 +25,27 @@ java.util.Date Descriptor (mapping to ISO-8601 string or epoch millis\u2014let's
 
 ## Method Summary
 
-| Modifier and Type                                                                                   | Method                                                                                                                                                                                                                            | Description |
-|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public [Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html)     | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)                                                                                                        |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toPrimitive](#toprimitive)([Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) jvmInstance)                                                                                                 |             |
-| public boolean                                                                                      | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector) |             |
+| Modifier and Type                                                                                   | Method                                                                                                                                                                                                                                      | Description |
+|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public [Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html)     | [toJvmType](#tojvmtype)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)        |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [toPrimitive](#toprimitive)([Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType) |             |
+| public boolean                                                                                      | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector)           |             |
 
-
-### Methods inherited from [AbstractTypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)
-
-getSchemaType, getServiceProperties, getJvmType
 
 ### Methods inherited from [AbstractScalarDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractScalarDescriptor.md)
 
 getFormat, formatError, populateSchema, getContentEncoding
+
+### Methods inherited from [AbstractTypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)
+
+getSchemaType, getServiceProperties, getJvmType
 
 
 ## Method Details
 
 ### toJvmType
 
-<span style="font-family: monospace; font-size: 80%;">public [Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text)</span>
+<span style="font-family: monospace; font-size: 80%;">public [Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) __toJvmType__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 
@@ -54,7 +54,7 @@ getFormat, formatError, populateSchema, getContentEncoding
 
 ### toPrimitive
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) jvmInstance)</span>
+<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __toPrimitive__([Date](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Date.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 

@@ -28,8 +28,12 @@ All Known Implementing Classes:<br/>
 | public abstract [PrimitiveType](../../../../../../../io/github/qishr/cascara/common/type/PrimitiveType.md)     | [getPrimitiveType](#getprimitivetype)()                                                                                              |                                                                                                                                                                  |
 | public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)   | [getContent](#getcontent)()                                                                                                          |                                                                                                                                                                  |
 | public default [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)    | [asString](#asstring)()                                                                                                              | Returns the string form or the primitive.                                                                                                                        |
-| public default int                                                                                             | [asInteger](#asinteger)()                                                                                                            |                                                                                                                                                                  |
-| public default int                                                                                             | [asInteger](#asinteger)(int defaultValue)                                                                                            |                                                                                                                                                                  |
+| public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html)    | [asNumber](#asnumber)()                                                                                                              |                                                                                                                                                                  |
+| public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html)    | [asNumber](#asnumber)([Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) defaultValue)     |                                                                                                                                                                  |
+| public default long                                                                                            | [asInteger](#asinteger)()                                                                                                            |                                                                                                                                                                  |
+| public default long                                                                                            | [asInteger](#asinteger)(long defaultValue)                                                                                           |                                                                                                                                                                  |
+| public default int                                                                                             | [asInt](#asint)()                                                                                                                    |                                                                                                                                                                  |
+| public default int                                                                                             | [asInt](#asint)(int defaultValue)                                                                                                    |                                                                                                                                                                  |
 | public default long                                                                                            | [asLong](#aslong)()                                                                                                                  |                                                                                                                                                                  |
 | public default long                                                                                            | [asLong](#aslong)(long defaultValue)                                                                                                 |                                                                                                                                                                  |
 | public default double                                                                                          | [asDouble](#asdouble)()                                                                                                              |                                                                                                                                                                  |
@@ -61,7 +65,8 @@ Sets the [QuoteStyle](../../../../../../../io/github/qishr/cascara/common/lang/u
 
 ### getLexeme
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getLexeme__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getLexeme__()</span>
 
 Returns the exact, unparsed text block directly from the file buffer.
 
@@ -70,7 +75,8 @@ Returns the exact, unparsed text block directly from the file buffer.
 
 ### getPrimitive
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) __getPrimitive__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) __getPrimitive__()</span>
 
 Returns the Java-native representation of the scalar (e.g., Integer, Boolean, String).
 
@@ -97,7 +103,8 @@ Returns the Java-native representation of the scalar (e.g., Integer, Boolean, St
 
 ### getContent
 
-<span style="font-family: monospace; font-size: 80%;">public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getContent__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public abstract [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getContent__()</span>
 
 
 
@@ -117,9 +124,18 @@ Returns the string form or the primitive.If the primitive is `null`, an empty st
 
 ---
 
-### asInteger
+### asNumber
 
-<span style="font-family: monospace; font-size: 80%;">public default int __asInteger__()</span>
+<span style="font-family: monospace; font-size: 80%;">public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) __asNumber__()</span>
+
+
+
+
+---
+
+### asNumber
+
+<span style="font-family: monospace; font-size: 80%;">public default [Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) __asNumber__([Number](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Number.html) defaultValue)</span>
 
 
 
@@ -128,7 +144,34 @@ Returns the string form or the primitive.If the primitive is `null`, an empty st
 
 ### asInteger
 
-<span style="font-family: monospace; font-size: 80%;">public default int __asInteger__(int defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public default long __asInteger__()</span>
+
+
+
+
+---
+
+### asInteger
+
+<span style="font-family: monospace; font-size: 80%;">public default long __asInteger__(long defaultValue)</span>
+
+
+
+
+---
+
+### asInt
+
+<span style="font-family: monospace; font-size: 80%;">public default int __asInt__()</span>
+
+
+
+
+---
+
+### asInt
+
+<span style="font-family: monospace; font-size: 80%;">public default int __asInt__(int defaultValue)</span>
 
 
 

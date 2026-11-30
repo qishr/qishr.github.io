@@ -5,7 +5,7 @@ Package [io.github.qishr.cascara.ui.api.data](index.md)
         io.github.qishr.cascara.ui.api.data.ObservableTreeData<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [ObservableTableData](../../../../../../../io/github/qishr/cascara/ui/api/data/ObservableTableData.md), [TreeData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/data/TreeData.md)<T, V>
+    [ObservableTableData](../../../../../../../io/github/qishr/cascara/ui/api/data/ObservableTableData.md), [TreeData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/util/TreeData.md)<T, V>
 
 All Known Implementing Classes:<br/>
     [ObservableTreeNode](../../../../../../../io/github/qishr/cascara/ui/data/ObservableTreeNode.md)
@@ -37,7 +37,7 @@ All Known Implementing Classes:<br/>
 
 **Specified By:**
 
-[TreeData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/data/TreeData.md)
+[TreeData](../../../../../../../../cascara.common/io/github/qishr/cascara/common/util/TreeData.md)
 
 
 ---

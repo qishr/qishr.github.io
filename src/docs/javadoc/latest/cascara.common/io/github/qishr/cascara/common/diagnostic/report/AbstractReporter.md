@@ -49,6 +49,7 @@ Direct Known Subtypes:<br/>
 | protected boolean                                                                                            | [isConsoleOutputEnabled](#isconsoleoutputenabled)()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |                                                                                              |
 | protected static void                                                                                        | [assertApiOverrideEnabled](#assertapioverrideenabled)()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                                                                              |
 | public T                                                                                                     | [addLogger](#addlogger)([Logger](../../../../../../../io/github/qishr/cascara/common/diagnostic/log/Logger.md) logger)                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                                              |
+| public T                                                                                                     | [removeLogger](#removelogger)([Logger](../../../../../../../io/github/qishr/cascara/common/diagnostic/log/Logger.md) logger)                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                              |
 | public [Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md)           | [getLevel](#getlevel)()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                                                                              |
 | public T                                                                                                     | [setLevel](#setlevel)([Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md) level)                                                                                                                                                                                                                                                                                                                                                                                                               | Sets the level of output when logging directly to the console.                               |
 | public T                                                                                                     | [setLineConsumer](#setlineconsumer)([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)> consumer)                                                                                                                                                                                                                                                                                  |                                                                                              |
@@ -220,6 +221,15 @@ The simple name of the class that made the report
 
 ---
 
+### removeLogger
+
+<span style="font-family: monospace; font-size: 80%;">public T __removeLogger__([Logger](../../../../../../../io/github/qishr/cascara/common/diagnostic/log/Logger.md) logger)</span>
+
+
+
+
+---
+
 ### getLevel
 
 <span style="font-family: monospace; font-size: 80%;">public [Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md) __getLevel__()</span>
@@ -248,7 +258,8 @@ Sets the level of output when logging directly to the console.
 
 ### setLineConsumer
 
-<span style="font-family: monospace; font-size: 80%;">public T __setLineConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)> consumer)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public T __setLineConsumer__([Consumer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/function/Consumer.html)<[String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)> consumer)</span>
 
 
 

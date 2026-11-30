@@ -7,7 +7,8 @@ Package [io.github.qishr.cascara.common.lang.processor](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public static class __Context__</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public static class __Context__</span>
 
 
 ## Constructor Summary
@@ -20,12 +21,12 @@ Package [io.github.qishr.cascara.common.lang.processor](index.md)
 
 ## Method Summary
 
-| Modifier and Type                                                                                    | Method                                                                                                                                                                                                                                              | Description |
-|------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md)            | [serialize](#serialize)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)         |             |
-| public C                                                                                             | [deserialize](#deserialize)([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) node, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)                      |             |
-| public [Enum](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Enum.html)      | [deserializeEnum](#deserializeenum)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) targetType) |             |
-| public [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) | [getReporter](#getreporter)()                                                                                                                                                                                                                       |             |
+| Modifier and Type                                                                                    | Method                                                                                                                                                                                                                                                                                                                                                            | Description |
+|------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md)            | [serialize](#serialize)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType, [ScalarPresentation](../../../../../../../io/github/qishr/cascara/common/type/ScalarPresentation.md)<?> presentation) |             |
+| public C                                                                                             | [deserialize](#deserialize)([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) node, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)                                                                                                                                    |             |
+| public [Enum](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Enum.html)      | [deserializeEnum](#deserializeenum)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) targetType)                                                                                                               |             |
+| public [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) | [getReporter](#getreporter)()                                                                                                                                                                                                                                                                                                                                     |             |
 
 
 
@@ -33,7 +34,8 @@ Package [io.github.qishr.cascara.common.lang.processor](index.md)
 
 ### serialize
 
-<span style="font-family: monospace; font-size: 80%;">public [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) __serialize__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) __serialize__([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType, [ScalarPresentation](../../../../../../../io/github/qishr/cascara/common/type/ScalarPresentation.md)<?> presentation)</span>
 
 
 
@@ -42,7 +44,8 @@ Package [io.github.qishr.cascara.common.lang.processor](index.md)
 
 ### deserialize
 
-<span style="font-family: monospace; font-size: 80%;">public C __deserialize__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) node, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public C __deserialize__([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) node, [Type](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Type.html) jvmType)</span>
 
 
 
@@ -60,7 +63,8 @@ Package [io.github.qishr.cascara.common.lang.processor](index.md)
 
 ### getReporter
 
-<span style="font-family: monospace; font-size: 80%;">public [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __getReporter__()</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) __getReporter__()</span>
 
 
 

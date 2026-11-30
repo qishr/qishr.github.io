@@ -5,7 +5,7 @@ Package [io.github.qishr.cascara.common.property](index.md)
         io.github.qishr.cascara.common.property.Properties<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md), [Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)<[Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)>, [Iterable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Iterable.html)<[Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<?>>
+    [TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md), [Duplicable](../../../../../../io/github/qishr/cascara/common/util/Duplicable.md)<[Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)>, [Iterable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Iterable.html)<[Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)<?>>
 
 
 ----
@@ -99,7 +99,7 @@ All Implemented Interfaces:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
@@ -115,7 +115,8 @@ All Implemented Interfaces:<br/>
 
 ### getProperty
 
-<span style="font-family: monospace; font-size: 80%;">public [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md) __getProperty__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md) __getProperty__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
 
 
 
@@ -139,14 +140,15 @@ All Implemented Interfaces:<br/>
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">public T __get__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public T __get__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
 
 
 
@@ -155,7 +157,8 @@ All Implemented Interfaces:<br/>
 
 ### getString
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getString__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getString__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name)</span>
 
 
 
@@ -164,13 +167,14 @@ All Implemented Interfaces:<br/>
 
 ### getString
 
-<span style="font-family: monospace; font-size: 80%;">public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Nullable<br/>
+public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getString__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
 
 
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---
@@ -291,7 +295,7 @@ Copies
 
 **Specified By:**
 
-[TabularData](../../../../../../io/github/qishr/cascara/common/data/TabularData.md)
+[TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
 
 
 ---

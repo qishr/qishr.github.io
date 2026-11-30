@@ -7,7 +7,8 @@ Package [io.github.qishr.cascara.common.exec](index.md)
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __JvmConfig__</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Beta<br/>
+public class __JvmConfig__</span>
 
 
 ## Constructor Summary
