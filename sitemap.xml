@@ -41,6 +41,14 @@
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
+         <loc>https://qishr.github.io/cascara/examples/color/color-test/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://qishr.github.io/cascara/examples/ui/demo/</loc>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
          <loc>https://qishr.github.io/cascara/file-formats/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
@@ -86,10 +94,6 @@
     </url>
     <url>
          <loc>https://qishr.github.io/cascara/language-processors/json/</loc>
-         <lastmod>2026-12-01</lastmod>
-    </url>
-    <url>
-         <loc>https://qishr.github.io/cascara/language-processors/serializer/</loc>
          <lastmod>2026-12-01</lastmod>
     </url>
     <url>
