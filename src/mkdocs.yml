@@ -93,6 +93,7 @@ plugins:
         - Configuration
         - Reporting
         - Serialization
+        - UI
   - literate-nav:
       nav_file: SUMMARY.md
   - redirects:
@@ -116,7 +117,6 @@ nav:
       - Cascara Schema: cascara/schema/index.md
       - Language Processors:
           - Overview: cascara/language-processors/index.md
-          - Serializer: cascara/language-processors/serializer/index.md
           - Cascara YAML:
               - Overview: cascara/language-processors/yaml/index.md
               - Performance Comparison: cascara/language-processors/yaml/performance-comparison.md

@@ -75,7 +75,7 @@ ThemeEngine.applyTheme(scene);
 This is the source code for the Cascara UI Demo app.
 
 ```java
---8<-- "examples/ui/Launcher.java"
+--8<-- "examples/ui/demo/Launcher.java"
 ```
 
 ## API Documentation

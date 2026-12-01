@@ -74,3 +74,38 @@ reporter
 ```
 
 The distinction between `addDiagnosticConsumer` and `setProblemConsumer` is worth noting: the diagnostic collector fires for everything at or above the configured level (including `DEBUG` and `TRACE` if the level is set low enough), while the problem collector fires only for `ERROR`, `WARN`, and `INFO` regardless of the level setting — useful when you want to capture actionable problems separately from verbose trace output.
+
+---
+
+## Loggers
+
+Cascara's diagnostic system is configurable - different loggers can be used. Cascara's own loggers such as `ConsoleLogger` can be configured via `LogFormatConfig`.
+
+### Log4j
+
+Log4j is supported via **cascara-logging-log4j**.
+
+#### Dependencies
+
+```groovy
+implementation 'org.apache.logging.log4j:log4j-api:2.25.5'
+implementation 'org.apache.logging.log4j:log4j-core:2.25.5'
+implementation 'io.github.qishr:cascara-logging-log4j:0.16.2'
+```
+
+#### module-info
+
+```java
+requires cascara.logging.log4j;
+requires org.apache.logging.log4j.core;
+```
+
+#### Usage
+
+To use Log4j with a reporter, call the `addLogger()` method. For example, with `GlobalReporter`:
+
+```java
+Log4jLogger log4j = new Log4jLogger();
+GlobalReporter.get().addLogger(log4j);
+```
+
