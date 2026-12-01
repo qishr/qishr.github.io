@@ -35,13 +35,13 @@ Package [io.github.qishr.cascara.schema.util](index.md)
 | public final [TrackableProperty](../../../../../../../cascara.common/io/github/qishr/cascara/common/trackable/property/TrackableProperty.md) | [objectSchemaProperty](#objectschemaproperty)()                                                                                                                                                                                                                |             |
 
 
-### Methods inherited from [AbstractTrackable](../../../../../../../cascara.common/io/github/qishr/cascara/common/trackable/AbstractTrackable.md)
-
-removeInvalidationTracker, invalidate, addInvalidationTracker
-
 ### Methods inherited from [TrackableObject](../../../../../../../cascara.common/io/github/qishr/cascara/common/trackable/TrackableObject.md)
 
 setAdditionalPropertiesAllowed, getTrackableList, getUri, putUserData, getString, getTrackable, getTrackables, getInteger, getPath, getValues, getObjectProperty, getDataContext, getLong, getTrackablesMap, get, getUserData, additionalPropertiesAllowed, getValuesMap, getBoolean
+
+### Methods inherited from [AbstractTrackable](../../../../../../../cascara.common/io/github/qishr/cascara/common/trackable/AbstractTrackable.md)
+
+removeInvalidationTracker, invalidate, addInvalidationTracker
 
 
 ## Method Details

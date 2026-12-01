@@ -3,13 +3,13 @@ Package [io.github.qishr.cascara.common.type.cascara](index.md)
 # Class ColorPrimitiveDescriptor
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
         [io.github.qishr.cascara.common.type.AbstractTypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)<[io.github.qishr.cascara.common.color.ColorPrimitive](../../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md)><br/>
-                [io.github.qishr.cascara.common.type.AbstractPresentableDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentableDescriptor.md)<[io.github.qishr.cascara.common.color.ColorPrimitive](../../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md), [io.github.qishr.cascara.common.color.ColorPresentation](../../../../../../../io/github/qishr/cascara/common/color/ColorPresentation.md)><br/>
+                [io.github.qishr.cascara.common.type.AbstractPresentationDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)<[io.github.qishr.cascara.common.color.ColorPrimitive](../../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md), [io.github.qishr.cascara.common.color.ColorPresentation](../../../../../../../io/github/qishr/cascara/common/color/ColorPresentation.md)><br/>
                         io.github.qishr.cascara.common.type.cascara.ColorPrimitiveDescriptor<br/>
 <br/>
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public class __ColorPrimitiveDescriptor__<br/>extends [AbstractPresentableDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentableDescriptor.md)<[ColorPrimitive](../../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md), [ColorPresentation](../../../../../../../io/github/qishr/cascara/common/color/ColorPresentation.md)>
+<span style="font-family: monospace; font-size: 80%;">public class __ColorPrimitiveDescriptor__<br/>extends [AbstractPresentationDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)<[ColorPrimitive](../../../../../../../io/github/qishr/cascara/common/color/ColorPrimitive.md), [ColorPresentation](../../../../../../../io/github/qishr/cascara/common/color/ColorPresentation.md)>
 </span>
 
 
@@ -30,13 +30,13 @@ Package [io.github.qishr.cascara.common.type.cascara](index.md)
 | public boolean                                                                                       | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector)                                                                                                                                  |             |
 
 
-### Methods inherited from [AbstractPresentableDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentableDescriptor.md)
-
-getFormat, formatError, populateSchema, getPresentationClass, getContentEncoding, toPrimitive
-
 ### Methods inherited from [AbstractTypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)
 
 getSchemaType, getServiceProperties, getJvmType
+
+### Methods inherited from [AbstractPresentationDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)
+
+getFormat, formatError, populateSchema, getPresentationClass, getContentEncoding, toPrimitive
 
 
 ## Method Details

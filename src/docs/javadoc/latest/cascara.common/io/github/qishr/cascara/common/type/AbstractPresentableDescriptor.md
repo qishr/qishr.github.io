@@ -1,12 +1,12 @@
 Package [io.github.qishr.cascara.common.type](index.md)
 
-# Class AbstractPresentableDescriptor
+# Class AbstractPresentationDescriptor
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
         [io.github.qishr.cascara.common.type.AbstractTypeDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)<T><br/>
-                io.github.qishr.cascara.common.type.AbstractPresentableDescriptor<br/>
+                io.github.qishr.cascara.common.type.AbstractPresentationDescriptor<br/>
 <br/>
 All Implemented Interfaces:<br/>
-    [PresentableDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentableDescriptor.md)<T, P>
+    [PresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentationDescriptor.md)<T, P>
 
 Direct Known Subtypes:<br/>
     [ColorPrimitiveDescriptor](../../../../../../io/github/qishr/cascara/common/type/cascara/ColorPrimitiveDescriptor.md)
@@ -14,7 +14,7 @@ Direct Known Subtypes:<br/>
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public abstract class __AbstractPresentableDescriptor__<br/>extends [AbstractTypeDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)<T>
+<span style="font-family: monospace; font-size: 80%;">public abstract class __AbstractPresentationDescriptor__<br/>extends [AbstractTypeDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)<T>
 </span>
 
 
@@ -31,8 +31,8 @@ Direct Known Subtypes:<br/>
 
 | Constructor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | Description |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| AbstractPresentableDescriptor([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> jvmType, [PrimitiveType](../../../../../../io/github/qishr/cascara/common/type/PrimitiveType.md) schemaType, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) format, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<P> presentationClass)                                                                                                               |             |
-| AbstractPresentableDescriptor([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> jvmType, [PrimitiveType](../../../../../../io/github/qishr/cascara/common/type/PrimitiveType.md) schemaType, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) format, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<P> presentationClass, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) contentEncoding) |             |
+| AbstractPresentationDescriptor([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> jvmType, [PrimitiveType](../../../../../../io/github/qishr/cascara/common/type/PrimitiveType.md) schemaType, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) format, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<P> presentationClass)                                                                                                               |             |
+| AbstractPresentationDescriptor([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> jvmType, [PrimitiveType](../../../../../../io/github/qishr/cascara/common/type/PrimitiveType.md) schemaType, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) format, [Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<P> presentationClass, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) contentEncoding) |             |
 
 
 
@@ -105,7 +105,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 **Specified By:**
 
-[PresentableDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentableDescriptor.md)
+[PresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentationDescriptor.md)
 
 
 ---
@@ -127,7 +127,7 @@ getSchemaType, getServiceProperties, getJvmType
 
 **Specified By:**
 
-[PresentableDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentableDescriptor.md)
+[PresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentationDescriptor.md)
 
 **Overrides:**
 

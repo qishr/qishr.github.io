@@ -35,9 +35,11 @@ theme:
     code: Roboto Mono
   features:
     - navigation.tabs
-    - navigation.sections
+    # - navigation.sections
     - content.code.copy
     - navigation.indexes
+    # - navigation.prune
+    # - navigation.expand
   palette:
     # Palette toggle for automatic mode
     - media: "(prefers-color-scheme)"
@@ -83,6 +85,14 @@ extra:
 
 plugins:
   - search
+  - tags:
+      tags_hierarchy: true
+      tags_hierarchy_separator: .
+      tags_allowed:
+        - Color
+        - Configuration
+        - Reporting
+        - Serialization
   - literate-nav:
       nav_file: SUMMARY.md
   - redirects:
@@ -94,39 +104,39 @@ nav:
   - Home: index.md
   - Getting Started:
       - Overview: cascara/getting-started/index.md
-      - Examples:
-        - Colors:
-            - ANSI 256 Color Lerp: cascara/examples/color/ansi-256-color-lerp.md
-            - Serializing Colors: cascara/examples/color/serializing-colors.md
+      - Examples: cascara/examples/
+      - Tutorials: cascara/tutorials/
   - Overview:
       - Overview: cascara/overview/index.md
-      - Configuration: cascara/configuration/index.md
+      - Configuration:
+          - Overview: cascara/configuration/index.md
+          - Reporting: cascara/configuration/reporting/index.md
+          - SPL: cascara/configuration/spl.md
       - Diagnostics: cascara/diagnostics/index.md
       - Cascara Schema: cascara/schema/index.md
-      - Language Processors: cascara/language-processors/index.md
-  - Language Processors:
-      - Overview: cascara/language-processors/index.md
-      - Serializer: cascara/language-processors/serializer/index.md
-      - Cascara YAML:
-          - Overview: cascara/language-processors/yaml/index.md
-          - Performance Comparison: cascara/language-processors/yaml/performance-comparison.md
-      - Cascara JSON: cascara/language-processors/json/index.md
-      - Cascara CT:
-          - Overview: cascara/language-processors/ct/index.md
-          - Language Reference:
-              - Overview: cascara/language-processors/ct/language-reference.md
-              - Keywords: cascara/language-processors/ct/keywords.md
-              - Types: cascara/language-processors/ct/types.md
-          - Gradle Plugin: cascara/language-processors/ct/gradle-plugin.md
-      - Extensible Design: cascara/language-processors/extensible-design/type-descriptors.md
-  - Cascara UI:
-      - Overview: cascara/ui/index.md
-      - Theme Engine: cascara/ui/theme-engine/index.md
-      - Localizable Menus: cascara/ui/localizable-menus/index.md
-      - Schema-Driven Controls: cascara/ui/schema-driven-controls/index.md
-      - VSIX Packeges:
-          - Overview: cascara/file-formats/vsix/index.md
-          - Gradle Plugin: cascara/file-formats/vsix/gradle-plugin.md
+      - Language Processors:
+          - Overview: cascara/language-processors/index.md
+          - Serializer: cascara/language-processors/serializer/index.md
+          - Cascara YAML:
+              - Overview: cascara/language-processors/yaml/index.md
+              - Performance Comparison: cascara/language-processors/yaml/performance-comparison.md
+          - Cascara JSON: cascara/language-processors/json/index.md
+          - Cascara CT:
+              - Overview: cascara/language-processors/ct/index.md
+              - Language Reference:
+                  - Overview: cascara/language-processors/ct/language-reference.md
+                  - Keywords: cascara/language-processors/ct/keywords.md
+                  - Types: cascara/language-processors/ct/types.md
+              - Gradle Plugin: cascara/language-processors/ct/gradle-plugin.md
+          - Extensible Design: cascara/language-processors/extensible-design/type-descriptors.md
+      - Cascara UI:
+          - Overview: cascara/ui/index.md
+          - Theme Engine: cascara/ui/theme-engine/index.md
+          - Localizable Menus: cascara/ui/localizable-menus/index.md
+          - Schema-Driven Controls: cascara/ui/schema-driven-controls/index.md
+          - VSIX Packeges:
+              - Overview: cascara/file-formats/vsix/index.md
+              - Gradle Plugin: cascara/file-formats/vsix/gradle-plugin.md
   - Javadoc: javadoc/latest/
   - Develop Cascara:
       - Building Core Modules: cascara/develop/building-core-modules.md

@@ -46,7 +46,7 @@ Package [io.github.qishr.cascara.common.util](index.md)
 
 ### Methods inherited from [Config](../../../../../../io/github/qishr/cascara/common/util/Config.md)
 
-ensureInitialized, get, get, get, getAllSettings, getAppliedSettings, setFileSystem, getNamespace
+get, get, get, get, getAllSettings, getAppliedSettings, getNamespace
 
 
 ## Method Details
@@ -56,10 +56,6 @@ ensureInitialized, get, get, get, getAllSettings, getAppliedSettings, setFileSys
 <span style="font-family: monospace; font-size: 80%;">protected void __init__()</span>
 
 
-
-**Overrides:**
-
-[Config](../../../../../../../cascara.common/io/github/qishr/cascara/common/util/Config.md#init)
 
 
 ---

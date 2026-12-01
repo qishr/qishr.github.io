@@ -32,18 +32,16 @@ public abstract class __Config__</span>
 
 ## Method Summary
 
-| Modifier and Type                                                                                   | Method                                                                                                                                                                                                                                                                                                                                                                                                                                              | Description |
-|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass)                                                                                                                                                                                                                                                                                                                              |             |
-| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) properties)                                                                                                                                                                                                             |             |
-| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) file, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) stream, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs) |             |
-| protected void                                                                                      | [ensureInitialized](#ensureinitialized)()                                                                                                                                                                                                                                                                                                                                                                                                           |             |
-| protected static void                                                                               | [setFileSystem](#setfilesystem)([FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)                                                                                                                                                                                                                                                                                                        |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [getNamespace](#getnamespace)()                                                                                                                                                                                                                                                                                                                                                                                                                     |             |
-| public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getPropertiesPath](#getpropertiespath)()                                                                                                                                                                                                                                                                                                                                                                                                           |             |
-| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)     | [getAllSettings](#getallsettings)()                                                                                                                                                                                                                                                                                                                                                                                                                 |             |
-| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)     | [getAppliedSettings](#getappliedsettings)()                                                                                                                                                                                                                                                                                                                                                                                                         |             |
-| protected void                                                                                      | [init](#init)()                                                                                                                                                                                                                                                                                                                                                                                                                                     |             |
+| Modifier and Type                                                                                   | Method                                                                                                                                                                                                                                                                                                                                               | Description |
+|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass)                                                                                                                                                                                                                               |             |
+| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) properties)                                                                                                              |             |
+| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)                                                                                                                  |             |
+| protected static T                                                                                  | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) properties, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs) |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [getNamespace](#getnamespace)()                                                                                                                                                                                                                                                                                                                      |             |
+| public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getPropertiesPath](#getpropertiespath)()                                                                                                                                                                                                                                                                                                            |             |
+| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)     | [getAllSettings](#getallsettings)()                                                                                                                                                                                                                                                                                                                  |             |
+| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)     | [getAppliedSettings](#getappliedsettings)()                                                                                                                                                                                                                                                                                                          |             |
 
 
 
@@ -69,25 +67,16 @@ public abstract class __Config__</span>
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">protected static T __get__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) file, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) stream, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)</span>
+<span style="font-family: monospace; font-size: 80%;">protected static T __get__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)</span>
 
 
 
 
 ---
 
-### ensureInitialized
+### get
 
-<span style="font-family: monospace; font-size: 80%;">protected void __ensureInitialized__()</span>
-
-
-
-
----
-
-### setFileSystem
-
-<span style="font-family: monospace; font-size: 80%;">protected static void __setFileSystem__([FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)</span>
+<span style="font-family: monospace; font-size: 80%;">protected static T __get__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<T> configClass, [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) properties, [FileSystem](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/FileSystem.html) fs)</span>
 
 
 
@@ -124,15 +113,6 @@ public abstract class __Config__</span>
 ### getAppliedSettings
 
 <span style="font-family: monospace; font-size: 80%;">public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html) __getAppliedSettings__()</span>
-
-
-
-
----
-
-### init
-
-<span style="font-family: monospace; font-size: 80%;">protected void __init__()</span>
 
 
 

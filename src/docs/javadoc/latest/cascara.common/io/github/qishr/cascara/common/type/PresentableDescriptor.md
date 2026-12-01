@@ -1,19 +1,19 @@
 Package [io.github.qishr.cascara.common.type](index.md)
 
-# Interface PresentableDescriptor
+# Interface PresentationDescriptor
 [java.lang.Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)<br/>
-        io.github.qishr.cascara.common.type.PresentableDescriptor<br/>
+        io.github.qishr.cascara.common.type.PresentationDescriptor<br/>
 <br/>
 All Implemented Interfaces:<br/>
     [ScalarDescriptor](../../../../../../io/github/qishr/cascara/common/type/ScalarDescriptor.md)<T>
 
 All Known Implementing Classes:<br/>
-    [AbstractPresentableDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractPresentableDescriptor.md)
+    [AbstractPresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)
 
 
 ----
 
-<span style="font-family: monospace; font-size: 80%;">public interface __PresentableDescriptor__</span>
+<span style="font-family: monospace; font-size: 80%;">public interface __PresentationDescriptor__</span>
 
 
 ## Method Summary
