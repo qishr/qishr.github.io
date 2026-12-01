@@ -1,0 +1,1 @@
+{"mappings": [{"item": {"url": "cascara/examples/color/ansi-256-color-lerp/", "title": "ANSI 256 Color Lerp"}, "tags": ["Color"]}, {"item": {"url": "cascara/tutorials/serialization/palette-json-tutorial/", "title": "Custom TypeSerializer Guide: Integrating PaletteJSON with Cascara"}, "tags": ["Color", "Serialization"]}]}
