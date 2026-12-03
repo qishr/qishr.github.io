@@ -2,7 +2,7 @@
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-common</artifactId>
-        <version>1.1.22</version>
+        <version>1.1.23</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
@@ -12,36 +12,46 @@
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-common-io</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-format-vsix</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-json</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-xml</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-yaml</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-schema</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-ui</artifactId>
-        <version>0.16.2</version>
+        <version>0.16.3</version>
+    </dependency>
+    <dependency>
+        <groupId>io.github.qishr</groupId>
+        <artifactId>cascara-macos-files</artifactId>
+        <version>1.2.0</version>
+    </dependency>
+    <dependency>
+        <groupId>io.github.qishr</groupId>
+        <artifactId>cascara-macos-menus</artifactId>
+        <version>0.3.0</version>
     </dependency>
 </dependencies>

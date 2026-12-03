@@ -2,7 +2,6 @@ public class Launcher extends Application {
     private Scene scene;
 
     public static void main(String[] args) {
-        // GlobalReporter.globalInstance().setPrintStackTrace(true);
         launch(args);
     }
 
@@ -32,7 +31,7 @@ public class Launcher extends Application {
             Localization.setActiveLanguage(language);
         });
 
-        HBox choserBox = new HBox(
+        HBox chooserBox = new HBox(
             8,
             themeLabel,
             themeChooser,
@@ -40,13 +39,13 @@ public class Launcher extends Application {
             languageLabel,
             languageChooser
         );
-        choserBox.setAlignment(Pos.CENTER);
-        Localization.bindDirection(choserBox);
+        chooserBox.setAlignment(Pos.CENTER);
+        Localization.bindDirection(chooserBox);
 
         VBox layout = new VBox();
         layout.setSpacing(8);
         layout.setPadding(new Insets(16));
-        layout.getChildren().add(choserBox);
+        layout.getChildren().add(chooserBox);
 
         layout.getChildren().add(new Samples().getView());
 
@@ -65,10 +64,6 @@ public class Launcher extends Application {
             primaryStage, "app.window-title",
             version
         );
-    }
-
-    @Override
-    public void stop() throws Exception {
     }
 
     private void registerTranslations() {
