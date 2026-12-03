@@ -2,6 +2,7 @@ public class Launcher extends Application {
     private Scene scene;
 
     public static void main(String[] args) {
+        // GlobalReporter.globalInstance().setPrintStackTrace(true);
         launch(args);
     }
 
@@ -64,6 +65,10 @@ public class Launcher extends Application {
             primaryStage, "app.window-title",
             version
         );
+    }
+
+    @Override
+    public void stop() throws Exception {
     }
 
     private void registerTranslations() {
