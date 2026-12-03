@@ -75,7 +75,7 @@ JavaFX schema-driven controls, theme engine, and styling with support for VS Cod
     | [io.github.qishr.cascara.ui.api.render.ArrayEditorRenderer](io/github/qishr/cascara/ui/api/render/ArrayEditorRenderer.md)             |             |
     | [io.github.qishr.cascara.ui.api.render.ScalarEditorRenderer](io/github/qishr/cascara/ui/api/render/ScalarEditorRenderer.md)           |             |
     | [io.github.qishr.cascara.ui.api.render.ScalarRenderer](io/github/qishr/cascara/ui/api/render/ScalarRenderer.md)                       |             |
-    | [io.github.qishr.cascara.ui.menu.SystemMenusService](io/github/qishr/cascara/ui/menu/SystemMenusService.md)                           |             |
+    | [io.github.qishr.cascara.ui.menu.CascaraMenus](io/github/qishr/cascara/ui/menu/CascaraMenus.md)                                       |             |
     | [io.github.qishr.cascara.ui.option.OptionProvider](io/github/qishr/cascara/ui/option/OptionProvider.md)                               |             |
 
 

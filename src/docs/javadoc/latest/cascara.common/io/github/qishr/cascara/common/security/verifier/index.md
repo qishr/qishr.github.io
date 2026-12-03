@@ -10,6 +10,7 @@
     |---------------------------------------------|-------------|
     | [CascaraJarVerifier](CascaraJarVerifier.md) |             |
     | [JarVerifier](JarVerifier.md)               |             |
+    | [SignatureBlock](SignatureBlock.md)         |             |
 
 
 === "Interfaces"
@@ -24,5 +25,6 @@
     | Class                                       | Description |
     |---------------------------------------------|-------------|
     | [CascaraJarVerifier](CascaraJarVerifier.md) |             |
+    | [SignatureBlock](SignatureBlock.md)         |             |
 
 

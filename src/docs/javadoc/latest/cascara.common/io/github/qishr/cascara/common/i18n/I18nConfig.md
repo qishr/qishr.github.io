@@ -23,7 +23,7 @@ Package [io.github.qishr.cascara.common.i18n](index.md)
 
 ### Methods inherited from [Config](../../../../../../io/github/qishr/cascara/common/util/Config.md)
 
-get, get, get, get, getAllSettings, getPropertiesPath, getAppliedSettings, getNamespace
+get, get, getAllSettings, getPropertiesPath, getAppliedSettings, getEffectiveNamespace
 
 
 ## Method Details

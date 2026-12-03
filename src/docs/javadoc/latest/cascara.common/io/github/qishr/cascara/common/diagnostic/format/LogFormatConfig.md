@@ -49,7 +49,7 @@ public class __LogFormatConfig__<br/>extends [Config](../../../../../../../io/gi
 
 ### Methods inherited from [Config](../../../../../../../io/github/qishr/cascara/common/util/Config.md)
 
-get, get, get, get, getAllSettings, getPropertiesPath, getAppliedSettings, getNamespace
+get, get, getAllSettings, getPropertiesPath, getAppliedSettings, getEffectiveNamespace
 
 
 ## Method Details

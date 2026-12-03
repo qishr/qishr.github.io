@@ -32,8 +32,6 @@
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_FORMAT              | format                                                                   |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
-| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_FORMAT              | format                                                                   |
-| public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | KEYWORD_CONTENT_ENCODING    | contentEncoding                                                          |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | MANIFEST_MF                 | META-INF/MANIFEST.MF                                                     |
 | public static final  [java.lang.String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | SCHEMA                      | cascara://core/schema-service/draft/cascara.common.io/content-type/1.0.0 |
 

@@ -27,6 +27,7 @@ All Implemented Interfaces:<br/>
 | [JVM_TYPE](#jvm_type)             |             |
 | [TITLE](#title)                   |             |
 | [CONTENT_TYPE](#content_type)     |             |
+| [PLATFORM](#platform)             |             |
 
 
 
@@ -109,6 +110,15 @@ public static final  TITLE
 ### CONTENT_TYPE
 
 public static final  CONTENT_TYPE
+
+
+
+
+---
+
+### PLATFORM
+
+public static final  PLATFORM
 
 
 

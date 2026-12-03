@@ -25,11 +25,11 @@ Package [io.github.qishr.cascara.common.security.exception](index.md)
 | UnsupportedDigestException([Throwable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Throwable.html) cause, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) algorithm) |             |
 
 
-### Methods inherited from [SignatureException](../../../../../../../io/github/qishr/cascara/common/security/exception/SignatureException.md)
-
-getSignatureStatus
-
 ### Methods inherited from [LocalizableSecurityException](../../../../../../../io/github/qishr/cascara/common/i18n/exception/LocalizableSecurityException.md)
 
 getLocalizableMessage, getLocalizedMessage, getMessage, getDetails
+
+### Methods inherited from [SignatureException](../../../../../../../io/github/qishr/cascara/common/security/exception/SignatureException.md)
+
+getSignatureStatus
 

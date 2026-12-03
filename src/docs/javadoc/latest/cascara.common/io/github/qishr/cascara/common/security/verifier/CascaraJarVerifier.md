@@ -35,7 +35,6 @@ All Implemented Interfaces:<br/>
 | public boolean                                                                                                               | [isTrustedManifestEntry](#istrustedmanifestentry)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)                                                                                                                                                                                                                                           |                                                                                                                                                                                                         |
 | public static [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)                       | [buildChain](#buildchain)([X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html) leaf, [Collection](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Collection.html)<[X509Certificate](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/cert/X509Certificate.html)> certificates) | Constructs an ordered certificate chain [leaf, intermediate1, intermediate2, ...] from a target leaf certificate and an unordered collection of certificates found in the PKCS#7 / CMS signature block. |
 | public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)                   | [resolveSignatureAlgorithm](#resolvesignaturealgorithm)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) digestOid, [PublicKey](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/PublicKey.html) publicKey)                                                                                                                   |                                                                                                                                                                                                         |
-| public static [SignedData](../../../../../../../io/github/qishr/cascara/common/security/cms/SignedData.md)                   | [signedDataOrNull](#signeddataornull)([ASN1Sequence](../../../../../../../io/github/qishr/cascara/common/security/asn1/types/constructed/ASN1Sequence.md) seq)                                                                                                                                                                                                                                      |                                                                                                                                                                                                         |
 
 
 
@@ -163,15 +162,6 @@ in the PKCS#7 / CMS signature block.
 ### resolveSignatureAlgorithm
 
 <span style="font-family: monospace; font-size: 80%;">public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __resolveSignatureAlgorithm__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) digestOid, [PublicKey](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/security/PublicKey.html) publicKey)</span>
-
-
-
-
----
-
-### signedDataOrNull
-
-<span style="font-family: monospace; font-size: 80%;">public static [SignedData](../../../../../../../io/github/qishr/cascara/common/security/cms/SignedData.md) __signedDataOrNull__([ASN1Sequence](../../../../../../../io/github/qishr/cascara/common/security/asn1/types/constructed/ASN1Sequence.md) seq)</span>
 
 
 

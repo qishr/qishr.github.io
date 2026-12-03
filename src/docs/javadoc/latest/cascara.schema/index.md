@@ -22,6 +22,7 @@ JSON Schema compatible schema validator, resolver, generator, compiler, decompil
     | [cascara.common](../cascara.common/index.md)                                                  | Cascara common APIs and utilities.                          |
     | [cascara.common.io](../cascara.common.io/index.md)                                            | Cascara common IO and content type utilities                |
     | [cascara.lang.json](../cascara.lang.json/index.md)                                            | Cascara JSON parsers, tokenizer, serializer, and converter. |
+    | [cascara.common.annotation](../cascara.common.annotation/index.md)                            | Cascara common APIs and utilities.                          |
 
 
 === "Opens"

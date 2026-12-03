@@ -8,7 +8,6 @@ Language-agnostic Primitive type and TypeDescriptor utilities.
 
     | Class                                                               | Description                             |
     |---------------------------------------------------------------------|-----------------------------------------|
-    | [AbstractFormatDescriptor](AbstractFormatDescriptor.md)             |                                         |
     | [AbstractPresentationDescriptor](AbstractPresentationDescriptor.md) |                                         |
     | [AbstractScalarDescriptor](AbstractScalarDescriptor.md)             |                                         |
     | [AbstractTypeDescriptor](AbstractTypeDescriptor.md)                 |                                         |
@@ -38,7 +37,6 @@ Language-agnostic Primitive type and TypeDescriptor utilities.
 
     | Class                                                               | Description                |
     |---------------------------------------------------------------------|----------------------------|
-    | [AbstractFormatDescriptor](AbstractFormatDescriptor.md)             |                            |
     | [AbstractPresentationDescriptor](AbstractPresentationDescriptor.md) |                            |
     | [AbstractScalarDescriptor](AbstractScalarDescriptor.md)             |                            |
     | [AbstractTypeDescriptor](AbstractTypeDescriptor.md)                 |                            |

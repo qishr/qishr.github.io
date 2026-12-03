@@ -6,15 +6,15 @@ macOS menu bar support
 
 === "All Classes and Interfaces"
 
-    | Class                                   | Description |
-    |-----------------------------------------|-------------|
-    | [MacosSystemMenus](MacosSystemMenus.md) |             |
+    | Class                                     | Description |
+    |-------------------------------------------|-------------|
+    | [CascaraMacosMenus](CascaraMacosMenus.md) |             |
 
 
 === "Classes"
 
-    | Class                                   | Description |
-    |-----------------------------------------|-------------|
-    | [MacosSystemMenus](MacosSystemMenus.md) |             |
+    | Class                                     | Description |
+    |-------------------------------------------|-------------|
+    | [CascaraMacosMenus](CascaraMacosMenus.md) |             |
 
 

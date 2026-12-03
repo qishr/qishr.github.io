@@ -30,23 +30,25 @@ Package [io.github.qishr.cascara.common.util](index.md)
 
 ## Method Summary
 
-| Modifier and Type                                                                                           | Method                                                                                                                                        | Description |
-|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md)                   | [open](#open)([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath)                           |             |
-| public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md)                   | [open](#open)([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath, boolean verify)           |             |
-| public [JarManifest](../../../../../../io/github/qishr/cascara/common/util/JarManifest.md)                  | [getManifest](#getmanifest)()                                                                                                                 |             |
-| public [JarEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/jar/JarEntry.html) | [getJarEntry](#getjarentry)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                |             |
-| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)             | [getJarEntries](#getjarentries)()                                                                                                             |             |
-| public [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) | [getInputStream](#getinputstream)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry) |             |
-| public [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) | [getInputStream](#getinputstream)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)     |             |
-| public byte[]                                                                                               | [extractFile](#extractfile)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)           |             |
-| public [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)                | [getMavenProperties](#getmavenproperties)()                                                                                                   |             |
-| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)         | [getModuleName](#getmodulename)()                                                                                                             |             |
-| public [Set](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Set.html)               | [getPackages](#getpackages)()                                                                                                                 |             |
-| public [Set](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Set.html)               | [getClassNames](#getclassnames)()                                                                                                             |             |
-| public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)  | [getClassName](#getclassname)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry)     |             |
-| public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)  | [getPackageName](#getpackagename)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry) |             |
-| public final boolean                                                                                        | [isMultiRelease](#ismultirelease)()                                                                                                           |             |
+| Modifier and Type                                                                                           | Method                                                                                                                                                          | Description |
+|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md)                   | [open](#open)([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath)                                             |             |
+| public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/JarFile.md)                   | [open](#open)([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) jarPath, boolean verify)                             |             |
+| public [JarManifest](../../../../../../io/github/qishr/cascara/common/util/JarManifest.md)                  | [getManifest](#getmanifest)()                                                                                                                                   |             |
+| public [JarEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/jar/JarEntry.html) | [getJarEntry](#getjarentry)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                                  |             |
+| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)             | [getJarEntries](#getjarentries)()                                                                                                                               |             |
+| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)             | [getJarEntries](#getjarentries)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)                         |             |
+| public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)             | [getJarEntries](#getjarentries)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName, boolean subDirContents) |             |
+| public [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) | [getInputStream](#getinputstream)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry)                   |             |
+| public [InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) | [getInputStream](#getinputstream)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)                       |             |
+| public byte[]                                                                                               | [extractFile](#extractfile)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)                             |             |
+| public [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)                | [getMavenProperties](#getmavenproperties)()                                                                                                                     |             |
+| public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)         | [getModuleName](#getmodulename)()                                                                                                                               |             |
+| public [Set](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Set.html)               | [getPackages](#getpackages)()                                                                                                                                   |             |
+| public [Set](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Set.html)               | [getClassNames](#getclassnames)()                                                                                                                               |             |
+| public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)  | [getClassName](#getclassname)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry)                       |             |
+| public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)  | [getPackageName](#getpackagename)([ZipEntry](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/zip/ZipEntry.html) entry)                   |             |
+| public final boolean                                                                                        | [isMultiRelease](#ismultirelease)()                                                                                                                             |             |
 
 
 ### Methods inherited from [ZipFile](../../../../../../io/github/qishr/cascara/common/util/ZipFile.md)
@@ -122,6 +124,24 @@ public static [JarFile](../../../../../../io/github/qishr/cascara/common/util/Ja
 ### getJarEntries
 
 <span style="font-family: monospace; font-size: 80%;">public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html) __getJarEntries__()</span>
+
+
+
+
+---
+
+### getJarEntries
+
+<span style="font-family: monospace; font-size: 80%;">public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html) __getJarEntries__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName)</span>
+
+
+
+
+---
+
+### getJarEntries
+
+<span style="font-family: monospace; font-size: 80%;">public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html) __getJarEntries__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) entryName, boolean subDirContents)</span>
 
 
 

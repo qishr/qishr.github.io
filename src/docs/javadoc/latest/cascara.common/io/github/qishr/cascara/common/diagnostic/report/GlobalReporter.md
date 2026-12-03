@@ -50,13 +50,13 @@ All Implemented Interfaces:<br/>
 | public static void                                                                                                      | [configureSerializer](#configureserializer)()                                                                                                                                                                                                                         |                                                                             |
 
 
-### Methods inherited from [AbstractReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/AbstractReporter.md)
-
-trace, reportsDebug, debug, reportsTrace, warnAt, error, warnAt, isProblem, addLogger, errorAt, errorAt, infoAt, reportAnyLevel, errorAt, warnAt, setLineConsumer, infoAt, error, errorAt, errorAt, warn, errorAt, assertApiOverrideEnabled, errorAt, errorAt, warnAt, infoAt, getWriter, warn, getLevel, errorAt, log, removeLogger, isSilent, error, info, warnAt
-
 ### Methods inherited from [ClassReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/ClassReporter.md)
 
 collectsProblems, self
+
+### Methods inherited from [AbstractReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/AbstractReporter.md)
+
+trace, reportsDebug, debug, reportsTrace, warnAt, error, warnAt, isProblem, addLogger, errorAt, errorAt, infoAt, reportAnyLevel, errorAt, warnAt, setLineConsumer, infoAt, error, errorAt, errorAt, warn, errorAt, assertApiOverrideEnabled, errorAt, errorAt, warnAt, infoAt, getWriter, warn, getLevel, errorAt, log, removeLogger, isSilent, error, info, warnAt
 
 
 ## Field Details

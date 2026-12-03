@@ -6,29 +6,27 @@
 
 === "All Classes and Interfaces"
 
-    | Class                                                     | Description |
-    |-----------------------------------------------------------|-------------|
-    | [ObservableMenuFactory](ObservableMenuFactory.md)         |             |
-    | [ObservableMenuItem](ObservableMenuItem.md)               |             |
-    | [StandardSystemMenus](StandardSystemMenus.md)             |             |
-    | [SystemMenusService](SystemMenusService.md)               |             |
-    | [SystemMenusServiceFactory](SystemMenusServiceFactory.md) |             |
+    | Class                                             | Description |
+    |---------------------------------------------------|-------------|
+    | [CascaraMenus](CascaraMenus.md)                   |             |
+    | [ObservableMenuFactory](ObservableMenuFactory.md) |             |
+    | [ObservableMenuItem](ObservableMenuItem.md)       |             |
+    | [StandardCascaraMenus](StandardCascaraMenus.md)   |             |
 
 
 === "Interfaces"
 
-    | Class                                       | Description |
-    |---------------------------------------------|-------------|
-    | [SystemMenusService](SystemMenusService.md) |             |
+    | Class                           | Description |
+    |---------------------------------|-------------|
+    | [CascaraMenus](CascaraMenus.md) |             |
 
 
 === "Classes"
 
-    | Class                                                     | Description |
-    |-----------------------------------------------------------|-------------|
-    | [ObservableMenuFactory](ObservableMenuFactory.md)         |             |
-    | [ObservableMenuItem](ObservableMenuItem.md)               |             |
-    | [StandardSystemMenus](StandardSystemMenus.md)             |             |
-    | [SystemMenusServiceFactory](SystemMenusServiceFactory.md) |             |
+    | Class                                             | Description |
+    |---------------------------------------------------|-------------|
+    | [ObservableMenuFactory](ObservableMenuFactory.md) |             |
+    | [ObservableMenuItem](ObservableMenuItem.md)       |             |
+    | [StandardCascaraMenus](StandardCascaraMenus.md)   |             |
 
 

@@ -22,6 +22,7 @@ Direct Known Subtypes:<br/>
 
 | Constructor                                                                                                                         | Description |
 |-------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| ObservableTreeNode([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) nodeName)           |             |
 | ObservableTreeNode(T parent, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) nodeName) |             |
 
 

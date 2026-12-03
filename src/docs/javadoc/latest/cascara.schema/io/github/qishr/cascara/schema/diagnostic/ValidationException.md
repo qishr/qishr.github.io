@@ -30,11 +30,11 @@ Package [io.github.qishr.cascara.schema.diagnostic](index.md)
 
 getRawMessage, getUri, getLine, setUri, getLocalizedMessage, getMessage, getColumn
 
-### Methods inherited from [SchemaException](../../../../../../io/github/qishr/cascara/schema/diagnostic/SchemaException.md)
-
-getType, getSchemaPath
-
 ### Methods inherited from [LocalizableRuntimeException](../../../../../../../cascara.common/io/github/qishr/cascara/common/i18n/exception/LocalizableRuntimeException.md)
 
 getLocalizableMessage, of, getDetails
+
+### Methods inherited from [SchemaException](../../../../../../io/github/qishr/cascara/schema/diagnostic/SchemaException.md)
+
+getType, getSchemaPath
 

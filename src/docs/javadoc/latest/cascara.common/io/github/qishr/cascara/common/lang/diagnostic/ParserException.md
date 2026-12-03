@@ -29,11 +29,11 @@ Direct Known Subtypes:<br/>
 | ParserException([Throwable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Throwable.html) cause, [LocalizableMessage](../../../../../../../io/github/qishr/cascara/common/i18n/LocalizableMessage.md) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details) | Constructor for I/O or Stream failures.                |
 
 
-### Methods inherited from [LocalizableRuntimeException](../../../../../../../io/github/qishr/cascara/common/i18n/exception/LocalizableRuntimeException.md)
-
-getLocalizableMessage, of, getDetails
-
 ### Methods inherited from [LocatableException](../../../../../../../io/github/qishr/cascara/common/exception/LocatableException.md)
 
 getRawMessage, getUri, getLine, setUri, getLocalizedMessage, getMessage, getColumn
+
+### Methods inherited from [LocalizableRuntimeException](../../../../../../../io/github/qishr/cascara/common/i18n/exception/LocalizableRuntimeException.md)
+
+getLocalizableMessage, of, getDetails
 

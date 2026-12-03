@@ -26,8 +26,8 @@
 
 === "Provides"
 
-    | Interface                                                                                                                 | Implementations                                                                                                 |
-    |---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-    | [io.github.qishr.cascara.ui.menu.SystemMenusService](../cascara.ui/io/github/qishr/cascara/ui/menu/SystemMenusService.md) | [io.github.qishr.cascara.macos.menus.MacosSystemMenus](io/github/qishr/cascara/macos/menus/MacosSystemMenus.md) |
+    | Interface                                                                                                     | Implementations                                                                                                   |
+    |---------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+    | [io.github.qishr.cascara.ui.menu.CascaraMenus](../cascara.ui/io/github/qishr/cascara/ui/menu/CascaraMenus.md) | [io.github.qishr.cascara.macos.menus.CascaraMacosMenus](io/github/qishr/cascara/macos/menus/CascaraMacosMenus.md) |
 
 

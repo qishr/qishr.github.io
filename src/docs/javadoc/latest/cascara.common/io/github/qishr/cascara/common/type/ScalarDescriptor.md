@@ -8,7 +8,7 @@ All Implemented Interfaces:<br/>
     [TypeDescriptor](../../../../../../io/github/qishr/cascara/common/type/TypeDescriptor.md)<T>
 
 All Known Implementing Classes:<br/>
-    [PresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentationDescriptor.md), [AbstractScalarDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractScalarDescriptor.md), [AbstractFormatDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractFormatDescriptor.md)
+    [PresentationDescriptor](../../../../../../io/github/qishr/cascara/common/type/PresentationDescriptor.md), [AbstractScalarDescriptor](../../../../../../io/github/qishr/cascara/common/type/AbstractScalarDescriptor.md)
 
 
 ----

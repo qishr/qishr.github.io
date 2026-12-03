@@ -6,15 +6,17 @@ A clean, modular, JNA-powered bridge for handling macOS FileOpen events in JavaF
 
 === "All Classes and Interfaces"
 
-    | Class                                             | Description |
-    |---------------------------------------------------|-------------|
-    | [MacosOpenFileListener](MacosOpenFileListener.md) |             |
+    | Class                                               | Description |
+    |-----------------------------------------------------|-------------|
+    | [MacosMovedFileListener](MacosMovedFileListener.md) |             |
+    | [MacosOpenFileListener](MacosOpenFileListener.md)   |             |
 
 
 === "Classes"
 
-    | Class                                             | Description |
-    |---------------------------------------------------|-------------|
-    | [MacosOpenFileListener](MacosOpenFileListener.md) |             |
+    | Class                                               | Description |
+    |-----------------------------------------------------|-------------|
+    | [MacosMovedFileListener](MacosMovedFileListener.md) |             |
+    | [MacosOpenFileListener](MacosOpenFileListener.md)   |             |
 
 
