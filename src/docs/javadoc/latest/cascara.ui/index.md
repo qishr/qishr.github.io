@@ -55,6 +55,7 @@ JavaFX schema-driven controls, theme engine, and styling with support for VS Cod
     | [io.github.qishr.cascara.ui.color](io/github/qishr/cascara/ui/color/index.md)                   |             |
     | [io.github.qishr.cascara.ui.control](io/github/qishr/cascara/ui/control/index.md)               |             |
     | [io.github.qishr.cascara.ui.render](io/github/qishr/cascara/ui/render/index.md)                 |             |
+    | [io.github.qishr.cascara.ui.schema](io/github/qishr/cascara/ui/schema/index.md)                 |             |
     | [io.github.qishr.cascara.ui.style](io/github/qishr/cascara/ui/style/index.md)                   |             |
     | [io.github.qishr.cascara.ui.style.custom](io/github/qishr/cascara/ui/style/custom/index.md)     |             |
     | io.github.qishr.cascara.ui.style.part                                                           |             |

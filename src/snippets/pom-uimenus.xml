@@ -2,56 +2,56 @@
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-common</artifactId>
-        <version>1.1.23</version>
+        <version>1.1.24</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-common-annotation</artifactId>
-        <version>0.1.1</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-common-io</artifactId>
-        <version>0.16.3</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-format-vsix</artifactId>
-        <version>0.16.3</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-json</artifactId>
-        <version>0.16.3</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-xml</artifactId>
-        <version>0.16.3</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-lang-yaml</artifactId>
-        <version>0.16.3</version>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
-        <artifactId>cascara-schema</artifactId>
-        <version>0.16.3</version>
-    </dependency>
-    <dependency>
-        <groupId>io.github.qishr</groupId>
-        <artifactId>cascara-ui</artifactId>
-        <version>0.16.3</version>
-    </dependency>
-    <dependency>
-        <groupId>io.github.qishr</groupId>
-        <artifactId>cascara-macos-files</artifactId>
-        <version>1.2.0</version>
+        <artifactId>cascara-logging-log4j</artifactId>
+        <version>0.16.4</version>
     </dependency>
     <dependency>
         <groupId>io.github.qishr</groupId>
         <artifactId>cascara-macos-menus</artifactId>
-        <version>0.3.0</version>
+        <version>0.3.1</version>
+    </dependency>
+    <dependency>
+        <groupId>io.github.qishr</groupId>
+        <artifactId>cascara-schema</artifactId>
+        <version>0.16.4</version>
+    </dependency>
+    <dependency>
+        <groupId>io.github.qishr</groupId>
+        <artifactId>cascara-ui</artifactId>
+        <version>0.16.4</version>
     </dependency>
 </dependencies>

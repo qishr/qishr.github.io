@@ -29,6 +29,7 @@ Package [io.github.qishr.cascara.common.util](index.md)
 | public static [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md)           | [initializeHome](#initializehome)([Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) homePath)                       |                                                                                                                                                                                                                                                 |
 | public static [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md)           | [initializeProperties](#initializeproperties)([InputStream](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/io/InputStream.html) properties) |                                                                                                                                                                                                                                                 |
 | public static [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md)           | [get](#get)()                                                                                                                                                  |                                                                                                                                                                                                                                                 |
+| public boolean                                                                                      | [isProfilingEnabled](#isprofilingenabled)()                                                                                                                    |                                                                                                                                                                                                                                                 |
 | public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getPath](#getpath)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) pathString)                                   |                                                                                                                                                                                                                                                 |
 | public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getHomePath](#gethomepath)()                                                                                                                                  |                                                                                                                                                                                                                                                 |
 | public [Path](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/nio/file/Path.html) | [getContentTypesPath](#getcontenttypespath)()                                                                                                                  | The path of the content types registry file.                                                                                                                                                                                                    |
@@ -91,6 +92,15 @@ get, get, getAllSettings, getAppliedSettings, getEffectiveNamespace
 ### get
 
 <span style="font-family: monospace; font-size: 80%;">public static [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md) __get__()</span>
+
+
+
+
+---
+
+### isProfilingEnabled
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __isProfilingEnabled__()</span>
 
 
 

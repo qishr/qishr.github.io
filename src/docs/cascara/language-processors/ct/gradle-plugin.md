@@ -27,7 +27,7 @@ plugins {
 --8<-- "build-ct.gradle"
 ```
 
-In this example, `ghostty`, `iterm2`, and `vscode` are **formats**, while `retroAmber`, `retroGreen`, `retroAmberOnBrightBeige`, etc are **configurations**. The names of the **formats** must match the name of a [`Format` declaration](types.md#format) in the source set.
+In this example, `ghostty`, `iterm2`, and `vscode` are **formats**, while `retroAmber`, `retroGreen`, `retroAmberOnBrightBeige`, etc are **configurations**. The names of the **formats** must match the name of a [`Format` declaration](language-reference/types.md#format) in the source set.
 
 The name of each **format** will be used as an output directory name under `build/themes`.
 
@@ -41,7 +41,7 @@ Each **configuration** specifies options which will be passed as arguments to th
 `ct` has a source set, similar to Java. The default source set path is: `src/main/ct`.
 Any arrangement of `.ct` source files can exist within the source set. For each **configuration** under a **format** in the `ct` Gradle block, an `entry` is specified. This `entry` must be the exact relative path to a `.ct` source file within the source set.
 
-See [language reference](language-reference.md) for information on how to write `.ct` source files.
+See [language reference](language-reference/index.md) for information on how to write `.ct` source files.
 
 ### Compiling
 

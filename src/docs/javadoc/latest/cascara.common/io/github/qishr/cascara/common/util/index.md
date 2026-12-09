@@ -22,6 +22,7 @@
     | [JarManifest](JarManifest.md)                 |                                                                           |
     | [JreUtils](JreUtils.md)                       |                                                                           |
     | [ModulePath](ModulePath.md)                   |                                                                           |
+    | [OperatingSystem](OperatingSystem.md)         | Provides constants to identify an operating system                        |
     | [Pair](Pair.md)                               |                                                                           |
     | [ReflectionUtils](ReflectionUtils.md)         |                                                                           |
     | [TabularData](TabularData.md)                 | Data that can represent a row within a table                              |
@@ -65,8 +66,9 @@
 
 === "Enum Classes"
 
-    | Class                     | Description |
-    |---------------------------|-------------|
-    | [UriScheme](UriScheme.md) |             |
+    | Class                                 | Description                                        |
+    |---------------------------------------|----------------------------------------------------|
+    | [OperatingSystem](OperatingSystem.md) | Provides constants to identify an operating system |
+    | [UriScheme](UriScheme.md)             |                                                    |
 
 

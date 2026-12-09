@@ -23,8 +23,8 @@ ECOSYSTEM=/Users/sandy/git/cascara/ecosystem
 --module-source-path cascara.schema=$ECOSYSTEM/core/cascara-schema/cascara-schema-lib/src/main/java \
 --module-source-path cascara.lang.ct=$ECOSYSTEM/extra/cascara-lang-ct/ct-dsl/src/main/java \
 --module-source-path cascara.ui=$ECOSYSTEM/extra/cascara-ui/cascara-ui-lib/src/main/java \
---module-source-path cascara.macos.files=$ECOSYSTEM/studio/cascara-macos-files/src/main/java \
---module-source-path cascara.macos.menus=$ECOSYSTEM/studio/cascara-macos-menus/src/main/java
+--module-source-path cascara.macos.files=$ECOSYSTEM/extra/cascara-macos-files/src/main/java \
+--module-source-path cascara.macos.menus=$ECOSYSTEM/extra/cascara-macos-menus/src/main/java
 
 
 #--module-path /Users/sandy/git/cascara/ecosystem/core/cascara-ui/cascara-ui/build/modulepath:/Users/sandy/git/cascara/ecosystem/studio/cascara-macos-files/build/modulepath/cascara-macos-files-1.1.1.jar:/Users/sandy/git/cascara/ecosystem/studio/cascara-macos-menus/build/modulepath/cascara-macos-menus-0.2.1.jar \

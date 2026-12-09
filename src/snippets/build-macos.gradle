@@ -7,8 +7,12 @@ dependencies {
     implementation "io.github.qishr:cascara-lang-xml:0.16.3"
     implementation "io.github.qishr:cascara-lang-yaml:0.16.3"
     implementation "io.github.qishr:cascara-schema:0.16.3"
-
     implementation "io.github.qishr:cascara-ui:0.16.3"
-    implementation "io.github.qishr:cascara-macos-files:1.2.0"
-    implementation "io.github.qishr:cascara-macos-menus:0.3.0"
+
+    implementation "io.github.qishr:cascara-logging-log4j:0.16.3"
+    implementation("io.github.qishr:cascara-macos-files:2.0.0");
+    implementation 'net.java.dev.jna:jna:5.7.0:jpms'
+    implementation("io.github.qishr:cascara-macos-menus:0.3.0") {
+        exclude group: 'net.java.dev.jna', module: 'jna'
+    }
 }

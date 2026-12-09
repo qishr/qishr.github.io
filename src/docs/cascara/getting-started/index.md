@@ -29,9 +29,9 @@ To use *Cascara UI* in a your project, add the following dependencies:
 
 === "Gradle"
     ```groovy
-    --8<-- "build-ui.gradle"
+    --8<-- "build-uidemo.gradle"
     ```
 === "Maven"
     ```xml
-    --8<-- "pom-ui.xml"
+    --8<-- "pom-uidemo.xml"
     ```

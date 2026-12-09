@@ -12,20 +12,22 @@ Enclosing Class:<br/>
 
 <span style="font-family: monospace; font-size: 80%;">public static interface __OpenFileHandler__</span>
 
+Functional interface for the handler method.
+
 
 ## Method Summary
 
-| Modifier and Type    | Method                                                                                                                        | Description |
-|----------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public abstract void | [openFile](#openfile)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) uriString) |             |
+| Modifier and Type    | Method                                                                                                               | Description |
+|----------------------|----------------------------------------------------------------------------------------------------------------------|-------------|
+| public abstract void | [openUri](#openuri)([URI](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/URI.html) uriString) |             |
 
 
 
 ## Method Details
 
-### openFile
+### openUri
 
-<span style="font-family: monospace; font-size: 80%;">public abstract void __openFile__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) uriString)</span>
+<span style="font-family: monospace; font-size: 80%;">public abstract void __openUri__([URI](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/net/URI.html) uriString)</span>
 
 
 

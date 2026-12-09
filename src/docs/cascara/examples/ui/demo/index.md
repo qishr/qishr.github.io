@@ -6,7 +6,7 @@ tags:
 # Cascara UI Demo
 
 ```java
---8<-- "examples/ui/demo/Launcher.java"
+--8<-- "examples/uidemo/Main.java"
 ```
 
 The source code for this example is on [GitHub](https://github.com/qishr/cascara-docs-examples/blob/main/examples/color/src/main/java/examples/ui/demo/Launcher.java).

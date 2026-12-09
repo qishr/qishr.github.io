@@ -262,7 +262,8 @@ public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common
 
 ### setHeuristicMatchEnabled
 
-<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+@io.github.qishr.cascara.common.annotation.NonNull<br/>
 public abstract [Serializer](../../../../../../../io/github/qishr/cascara/common/lang/processor/Serializer.md) __setHeuristicMatchEnabled__(boolean b)</span>
 
 

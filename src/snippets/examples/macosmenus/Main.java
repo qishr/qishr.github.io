@@ -7,6 +7,6 @@ public class Main {
             System.err.println("Failed to initialize with app.properties: " + e.getLocalizedMessage());
             System.exit(1);
         }
-        Application.launch(JarOpener.class, args);
+        Application.launch(MenusDemo.class, args);
     }
 }

@@ -18,15 +18,15 @@ All Known Implementing Classes:<br/>
 
 ## Method Summary
 
-| Modifier and Type                                                                                             | Method                                                                                                                                                                                                                | Description |
-|---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public abstract void                                                                                          | [setOnAbout](#setonabout)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                                   |             |
-| public abstract void                                                                                          | [setOnSettings](#setonsettings)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                             |             |
-| public abstract void                                                                                          | [setOnQuit](#setonquit)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                                     |             |
-| public abstract [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [getRoot](#getroot)()                                                                                                                                                                                                 |             |
-| public abstract [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [addWindowMenu](#addwindowmenu)()                                                                                                                                                                                     |             |
-| public abstract void                                                                                          | [initialize](#initialize)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName) |             |
-| public static [CascaraMenus](../../../../../../io/github/qishr/cascara/ui/menu/CascaraMenus.md)               | [get](#get)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName)               |             |
+| Modifier and Type                                                                                             | Method                                                                                                                                    | Description |
+|---------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public abstract void                                                                                          | [setOnAbout](#setonabout)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)       |             |
+| public abstract void                                                                                          | [setOnSettings](#setonsettings)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler) |             |
+| public abstract void                                                                                          | [setOnQuit](#setonquit)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)         |             |
+| public abstract [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [getRoot](#getroot)()                                                                                                                     |             |
+| public abstract [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [addWindowMenu](#addwindowmenu)()                                                                                                         |             |
+| public abstract void                                                                                          | [initialize](#initialize)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)                           |             |
+| public static [CascaraMenus](../../../../../../io/github/qishr/cascara/ui/menu/CascaraMenus.md)               | [get](#get)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)                                         |             |
 
 
 
@@ -79,7 +79,7 @@ All Known Implementing Classes:<br/>
 
 ### initialize
 
-<span style="font-family: monospace; font-size: 80%;">public abstract void __initialize__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName)</span>
+<span style="font-family: monospace; font-size: 80%;">public abstract void __initialize__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)</span>
 
 
 
@@ -88,7 +88,7 @@ All Known Implementing Classes:<br/>
 
 ### get
 
-<span style="font-family: monospace; font-size: 80%;">public static [CascaraMenus](../../../../../../io/github/qishr/cascara/ui/menu/CascaraMenus.md) __get__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName)</span>
+<span style="font-family: monospace; font-size: 80%;">public static [CascaraMenus](../../../../../../io/github/qishr/cascara/ui/menu/CascaraMenus.md) __get__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)</span>
 
 
 

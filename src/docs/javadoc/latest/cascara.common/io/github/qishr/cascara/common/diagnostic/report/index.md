@@ -15,9 +15,9 @@
     | [LocalReporter](LocalReporter.md)                       |             |
     | [NoOpReportWriter](NoOpReportWriter.md)                 |             |
     | [NoOpReporter](NoOpReporter.md)                         |             |
+    | [ReportConfig](ReportConfig.md)                         |             |
     | [ReportWriter](ReportWriter.md)                         |             |
     | [Reporter](Reporter.md)                                 |             |
-    | [ReporterConfig](ReporterConfig.md)                     |             |
     | [SilentCollectingReporter](SilentCollectingReporter.md) |             |
 
 
@@ -39,8 +39,8 @@
     | [LocalReporter](LocalReporter.md)                       |             |
     | [NoOpReportWriter](NoOpReportWriter.md)                 |             |
     | [NoOpReporter](NoOpReporter.md)                         |             |
+    | [ReportConfig](ReportConfig.md)                         |             |
     | [ReportWriter](ReportWriter.md)                         |             |
-    | [ReporterConfig](ReporterConfig.md)                     |             |
     | [SilentCollectingReporter](SilentCollectingReporter.md) |             |
 
 

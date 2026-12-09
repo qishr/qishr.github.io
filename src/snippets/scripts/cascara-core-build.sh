@@ -13,6 +13,6 @@ CASCARA_MODULES=(
 for mod in "${CASCARA_MODULES[@]}"; do
   echo "Building $mod"
   cd $mod
-  ./gradlew buildModule publishToMavenLocal -x check -x javadoc || exit 1
+  ./gradlew buildArtifact publishToMavenLocal -x check -x javadoc || exit 1
   cd ..
 done

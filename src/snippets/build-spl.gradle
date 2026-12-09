@@ -1,8 +1,8 @@
 dependencies {
-    implementation "io.github.qishr:cascara-common:1.1.23"
-    implementation "io.github.qishr:cascara-common-annotation:0.1.1"
-    implementation "io.github.qishr:cascara-common-io:0.16.3"
-    implementation "io.github.qishr:cascara-lang-json:0.16.3"
-    implementation "io.github.qishr:cascara-lang-xml:0.16.3"
-    implementation "io.github.qishr:cascara-lang-yaml:0.16.3"
+    implementation "io.github.qishr:cascara-common:1.1.24"
+    implementation "io.github.qishr:cascara-common-annotation:0.16.4"
+    implementation "io.github.qishr:cascara-common-io:0.16.4"
+    implementation "io.github.qishr:cascara-lang-json:0.16.4"
+    implementation "io.github.qishr:cascara-lang-xml:0.16.4"
+    implementation "io.github.qishr:cascara-lang-yaml:0.16.4"
 }

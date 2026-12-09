@@ -18,18 +18,19 @@ Direct Known Subtypes:<br/>
 
 ## Field Summary
 
-| Modifier and Type               | Field                           | Description                                       |
-|---------------------------------|---------------------------------|---------------------------------------------------|
-| protected static final ZoneId   | [UTC](#utc)                     |                                                   |
-| protected ConsoleLogger         | [consoleLogger](#consolelogger) |                                                   |
-| protected LogFormatConfig       | [formatConfig](#formatconfig)   |                                                   |
-| protected static ReporterConfig | [globalConfig](#globalconfig)   |                                                   |
-| protected Level                 | [level](#level)                 |                                                   |
-| protected LineLogger            | [lineLogger](#linelogger)       |                                                   |
-| protected List<Logger>          | [loggers](#loggers)             |                                                   |
-| protected Serializer<?>         | [serializer](#serializer)       |                                                   |
-| protected String                | [source](#source)               | The simple name of the class that made the report |
-| protected ReportWriter[]        | [writers](#writers)             |                                                   |
+| Modifier and Type             | Field                           | Description                                       |
+|-------------------------------|---------------------------------|---------------------------------------------------|
+| protected static final ZoneId | [UTC](#utc)                     |                                                   |
+| protected ConsoleLogger       | [consoleLogger](#consolelogger) |                                                   |
+| protected LogFormatConfig     | [formatConfig](#formatconfig)   |                                                   |
+| protected Level               | [level](#level)                 |                                                   |
+| protected LineLogger          | [lineLogger](#linelogger)       |                                                   |
+| protected static LogConfig    | [logConfig](#logconfig)         |                                                   |
+| protected List<Logger>        | [loggers](#loggers)             |                                                   |
+| protected static ReportConfig | [reportConfig](#reportconfig)   |                                                   |
+| protected Serializer<?>       | [serializer](#serializer)       |                                                   |
+| protected String              | [source](#source)               | The simple name of the class that made the report |
+| protected ReportWriter[]      | [writers](#writers)             |                                                   |
 
 
 
@@ -119,15 +120,6 @@ Direct Known Subtypes:<br/>
 
 ---
 
-### globalConfig
-
-<span style="font-family: monospace; font-size: 80%;">protected static ReporterConfig __globalConfig__</span>
-
-
-
-
----
-
 ### level
 
 <span style="font-family: monospace; font-size: 80%;">protected Level __level__</span>
@@ -146,9 +138,27 @@ Direct Known Subtypes:<br/>
 
 ---
 
+### logConfig
+
+<span style="font-family: monospace; font-size: 80%;">protected static LogConfig __logConfig__</span>
+
+
+
+
+---
+
 ### loggers
 
 <span style="font-family: monospace; font-size: 80%;">protected List<Logger> __loggers__</span>
+
+
+
+
+---
+
+### reportConfig
+
+<span style="font-family: monospace; font-size: 80%;">protected static ReportConfig __reportConfig__</span>
 
 
 

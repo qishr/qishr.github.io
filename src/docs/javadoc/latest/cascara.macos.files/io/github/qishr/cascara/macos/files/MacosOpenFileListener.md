@@ -9,6 +9,8 @@ Package [io.github.qishr.cascara.macos.files](index.md)
 
 <span style="font-family: monospace; font-size: 80%;">public class __MacosOpenFileListener__</span>
 
+Listens for macOS Carbon framework Apple Events and calls a handler method set up via setHandler.
+
 
 ## Nested Class Summary
 
@@ -37,10 +39,9 @@ Package [io.github.qishr.cascara.macos.files](index.md)
 
 ## Method Summary
 
-| Modifier and Type                                                                                          | Method                                                                                                                                               | Description |
-|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) | [getUri](#geturi)()                                                                                                                                  |             |
-| public static void                                                                                         | [setHandler](#sethandler)([OpenFileHandler](../../../../../../io/github/qishr/cascara/macos/files/MacosOpenFileListener.OpenFileHandler.md) handler) |             |
+| Modifier and Type  | Method                                                                                                                                               | Description                             |
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
+| public static void | [setHandler](#sethandler)([OpenFileHandler](../../../../../../io/github/qishr/cascara/macos/files/MacosOpenFileListener.OpenFileHandler.md) handler) | Configures a handler method for events. |
 
 
 
@@ -67,20 +68,11 @@ Package [io.github.qishr.cascara.macos.files](index.md)
 
 ## Method Details
 
-### getUri
-
-<span style="font-family: monospace; font-size: 80%;">public static [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) __getUri__()</span>
-
-
-
-
----
-
 ### setHandler
 
 <span style="font-family: monospace; font-size: 80%;">public static void __setHandler__([OpenFileHandler](../../../../../../io/github/qishr/cascara/macos/files/MacosOpenFileListener.OpenFileHandler.md) handler)</span>
 
-
+Configures a handler method for events.
 
 
 ---

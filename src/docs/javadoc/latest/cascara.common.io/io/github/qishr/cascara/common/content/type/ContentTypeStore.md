@@ -17,7 +17,6 @@ All Implemented Interfaces:<br/>
 
 | Modifier and Type                                                                                               | Method                                                                                                                                                                                                                                                                                                                                                       | Description |
 |-----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public void                                                                                                     | [setReporter](#setreporter)([Reporter](../../../../../../../../cascara.common/io/github/qishr/cascara/common/diagnostic/report/Reporter.md) reporter)                                                                                                                                                                                                        |             |
 | public [ContentType](../../../../../../../../cascara.common/io/github/qishr/cascara/common/util/ContentType.md) | [resolve](#resolve)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) type)                                                                                                                                                                                                                                       |             |
 | public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)                 | [getAll](#getall)()                                                                                                                                                                                                                                                                                                                                          |             |
 | public void                                                                                                     | [addAll](#addall)([Collection](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Collection.html)<? extends [ContentType](../../../../../../../../cascara.common/io/github/qishr/cascara/common/util/ContentType.md)> contentTypes)                                                                                                     |             |
@@ -28,15 +27,6 @@ All Implemented Interfaces:<br/>
 
 
 ## Method Details
-
-### setReporter
-
-<span style="font-family: monospace; font-size: 80%;">public void __setReporter__([Reporter](../../../../../../../../cascara.common/io/github/qishr/cascara/common/diagnostic/report/Reporter.md) reporter)</span>
-
-
-
-
----
 
 ### resolve
 

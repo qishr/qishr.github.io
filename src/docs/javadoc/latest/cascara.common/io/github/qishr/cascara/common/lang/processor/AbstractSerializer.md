@@ -41,8 +41,9 @@ Direct Known Subtypes:<br/>
 |-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
 | protected abstract T                                                                                                        | [self](#self)()                                                                                                                                                                                                                                                                                                                                                 |                                                                                              |
 | protected abstract K                                                                                                        | [serializeKey](#serializekey)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) key)                                                                                                                                                                                                                                 |                                                                                              |
-| public T                                                                                                                    | [setProviderFactoryEnabled](#setproviderfactoryenabled)(boolean b)                                                                                                                                                                                                                                                                                              |                                                                                              |
+| public T                                                                                                                    | [setAllowConcurrentUse](#setallowconcurrentuse)(boolean b)                                                                                                                                                                                                                                                                                                      |                                                                                              |
 | public T                                                                                                                    | [setHeuristicMatchEnabled](#setheuristicmatchenabled)(boolean b)                                                                                                                                                                                                                                                                                                |                                                                                              |
+| public T                                                                                                                    | [setProviderFactoryEnabled](#setproviderfactoryenabled)(boolean b)                                                                                                                                                                                                                                                                                              |                                                                                              |
 | public T                                                                                                                    | [setTypeConfig](#settypeconfig)([TypeConfig](../../../../../../../io/github/qishr/cascara/common/type/TypeConfig.md) typeConfig)                                                                                                                                                                                                                                |                                                                                              |
 | protected N                                                                                                                 | [serialize](#serialize)([Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) jvmInstance)                                                                                                                                                                                                                               | Creates the appropriate AstNode (Scalar, Sequence, or Map) based on the Java value type.     |
 | protected C                                                                                                                 | [deserialize](#deserialize)([AstNode](../../../../../../../io/github/qishr/cascara/common/lang/ast/AstNode.md) node, [TypeReference](../../../../../../../io/github/qishr/cascara/common/type/TypeReference.md)<C> typeRef)                                                                                                                                     | Converts an AST structure back into a Java object of the generic type referenced by typeRef. |
@@ -57,6 +58,7 @@ Direct Known Subtypes:<br/>
 | protected void                                                                                                              | [warnInaccessible](#warninaccessible)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<?> jvmType, [Field](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/reflect/Field.html) field, [Throwable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Throwable.html) t)    |                                                                                              |
 | protected void                                                                                                              | [debug](#debug)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)                                                                                                                                   |                                                                                              |
 | protected void                                                                                                              | [trace](#trace)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)                                                                                                                                   |                                                                                              |
+| protected void                                                                                                              | [trace](#trace)(int depth, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)                                                                                                                        |                                                                                              |
 | protected void                                                                                                              | [report](#report)([Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md) level, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)                              |                                                                                              |
 
 
@@ -112,10 +114,22 @@ protected abstract T __self__()</span>
 
 ---
 
-### setProviderFactoryEnabled
+### setAllowConcurrentUse
 
-<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
-public T __setProviderFactoryEnabled__(boolean b)</span>
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public T __setAllowConcurrentUse__(boolean b)</span>
+
+
+
+
+---
+
+### setHeuristicMatchEnabled
+
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+@io.github.qishr.cascara.common.annotation.NonNull<br/>
+public T __setHeuristicMatchEnabled__(boolean b)</span>
 
 
 
@@ -126,10 +140,10 @@ public T __setProviderFactoryEnabled__(boolean b)</span>
 
 ---
 
-### setHeuristicMatchEnabled
+### setProviderFactoryEnabled
 
 <span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.NonNull<br/>
-public T __setHeuristicMatchEnabled__(boolean b)</span>
+public T __setProviderFactoryEnabled__(boolean b)</span>
 
 
 
@@ -281,6 +295,15 @@ public T __registerTypeDescriptor__([TypeDescriptor](../../../../../../../io/git
 ### trace
 
 <span style="font-family: monospace; font-size: 80%;">protected void __trace__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)</span>
+
+
+
+
+---
+
+### trace
+
+<span style="font-family: monospace; font-size: 80%;">protected void __trace__(int depth, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) message, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)[] details)</span>
 
 
 

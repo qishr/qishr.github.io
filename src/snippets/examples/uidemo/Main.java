@@ -1,4 +1,4 @@
-public class Launcher extends Application {
+public class Main extends Application {
     private Scene scene;
 
     public static void main(String[] args) {

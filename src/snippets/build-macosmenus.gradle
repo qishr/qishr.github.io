@@ -1,0 +1,14 @@
+dependencies {
+    implementation "io.github.qishr:cascara-common:1.1.24"
+    implementation "io.github.qishr:cascara-common-annotation:0.16.4"
+    implementation "io.github.qishr:cascara-common-io:0.16.4"
+    implementation "io.github.qishr:cascara-format-vsix:0.16.4"
+    implementation "io.github.qishr:cascara-lang-json:0.16.4"
+    implementation "io.github.qishr:cascara-lang-xml:0.16.4"
+    implementation "io.github.qishr:cascara-lang-yaml:0.16.4"
+    implementation "io.github.qishr:cascara-logging-log4j:0.16.4"
+    implementation "io.github.qishr:cascara-macos-files:2.0.0"
+    implementation "io.github.qishr:cascara-macos-menus:0.3.1"
+    implementation "io.github.qishr:cascara-schema:0.16.4"
+    implementation "io.github.qishr:cascara-ui:0.16.4"
+}

@@ -5,7 +5,7 @@ Package [io.github.qishr.cascara.common.util](index.md)
         io.github.qishr.cascara.common.util.Config<br/>
 <br/>
 Direct Known Subtypes:<br/>
-    [LogFormatConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md), [ConsoleLoggerConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/log/ConsoleLoggerConfig.md), [ReporterConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/report/ReporterConfig.md), [I18nConfig](../../../../../../io/github/qishr/cascara/common/i18n/I18nConfig.md), [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md), [TypeConfig](../../../../../../io/github/qishr/cascara/common/type/TypeConfig.md), [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md)
+    [LogFormatConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/format/LogFormatConfig.md), [LogConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/log/LogConfig.md), [ConsoleLoggerConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/log/ConsoleLoggerConfig.md), [ReportConfig](../../../../../../io/github/qishr/cascara/common/diagnostic/report/ReportConfig.md), [I18nConfig](../../../../../../io/github/qishr/cascara/common/i18n/I18nConfig.md), [SplConfig](../../../../../../io/github/qishr/cascara/common/service/SplConfig.md), [TypeConfig](../../../../../../io/github/qishr/cascara/common/type/TypeConfig.md), [Cascara](../../../../../../io/github/qishr/cascara/common/util/Cascara.md)
 
 
 ----

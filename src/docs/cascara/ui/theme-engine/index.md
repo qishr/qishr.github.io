@@ -46,7 +46,7 @@ To install a VS Code theme for the Cascara Theme Engine, copy the `.vsix` file i
 To use it in a Gradle project, add the following dependencies:
 
 ```groovy
---8<-- "build-ui.gradle"
+--8<-- "build-uidemo.gradle"
 ```
 
 ## Example Usage
@@ -75,7 +75,7 @@ ThemeEngine.applyTheme(scene);
 This is the source code for the Cascara UI Demo app.
 
 ```java
---8<-- "examples/ui/demo/Launcher.java"
+--8<-- "examples/uidemo/Main.java"
 ```
 
 ## API Documentation

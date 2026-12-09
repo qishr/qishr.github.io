@@ -30,13 +30,13 @@ Package [io.github.qishr.cascara.common.type.cascara](index.md)
 | public boolean                                                                                       | [validate](#validate)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) text, [Reporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/Reporter.md) collector)                                                                                                                                  |             |
 
 
-### Methods inherited from [AbstractPresentationDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)
-
-getFormat, formatError, populateSchema, getPresentationClass, getContentEncoding, toPrimitive
-
 ### Methods inherited from [AbstractTypeDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractTypeDescriptor.md)
 
 getSchemaType, getServiceProperties, getJvmType
+
+### Methods inherited from [AbstractPresentationDescriptor](../../../../../../../io/github/qishr/cascara/common/type/AbstractPresentationDescriptor.md)
+
+getFormat, formatError, populateSchema, getPresentationClass, getContentEncoding, toPrimitive
 
 
 ## Method Details

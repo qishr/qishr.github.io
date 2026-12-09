@@ -67,6 +67,7 @@ All Implemented Interfaces:<br/>
 | [METHOD_EXEC_FAILED](#method_exec_failed)                         |             |
 | [CLASS_CAST_FAILED](#class_cast_failed)                           |             |
 | [CLASS_NOT_SERIALIZABLE](#class_not_serializable)                 |             |
+| [NOT_PROPERTY_VALUE](#not_property_value)                         |             |
 
 
 
@@ -509,6 +510,15 @@ public static final  CLASS_CAST_FAILED
 ### CLASS_NOT_SERIALIZABLE
 
 public static final  CLASS_NOT_SERIALIZABLE
+
+
+
+
+---
+
+### NOT_PROPERTY_VALUE
+
+public static final  NOT_PROPERTY_VALUE
 
 
 

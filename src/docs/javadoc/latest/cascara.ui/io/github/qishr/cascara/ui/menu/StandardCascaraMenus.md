@@ -23,17 +23,17 @@ All Implemented Interfaces:<br/>
 
 ## Method Summary
 
-| Modifier and Type                                                                                    | Method                                                                                                                                                                                                                | Description |
-|------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
-| public void                                                                                          | [setOnAbout](#setonabout)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                                   |             |
-| public void                                                                                          | [onAbout](#onabout)()                                                                                                                                                                                                 |             |
-| public void                                                                                          | [setOnSettings](#setonsettings)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                             |             |
-| public void                                                                                          | [onSettings](#onsettings)()                                                                                                                                                                                           |             |
-| public void                                                                                          | [setOnQuit](#setonquit)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)                                                                                     |             |
-| public void                                                                                          | [onQuit](#onquit)()                                                                                                                                                                                                   |             |
-| public [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [getRoot](#getroot)()                                                                                                                                                                                                 |             |
-| public void                                                                                          | [initialize](#initialize)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName) |             |
-| public [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [addWindowMenu](#addwindowmenu)()                                                                                                                                                                                     |             |
+| Modifier and Type                                                                                    | Method                                                                                                                                    | Description |
+|------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-------------|
+| public void                                                                                          | [setOnAbout](#setonabout)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)       |             |
+| public void                                                                                          | [onAbout](#onabout)()                                                                                                                     |             |
+| public void                                                                                          | [setOnSettings](#setonsettings)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler) |             |
+| public void                                                                                          | [onSettings](#onsettings)()                                                                                                               |             |
+| public void                                                                                          | [setOnQuit](#setonquit)([Runnable](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Runnable.html) handler)         |             |
+| public void                                                                                          | [onQuit](#onquit)()                                                                                                                       |             |
+| public [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [getRoot](#getroot)()                                                                                                                     |             |
+| public void                                                                                          | [initialize](#initialize)([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)                           |             |
+| public [ObservableMenuItem](../../../../../../io/github/qishr/cascara/ui/menu/ObservableMenuItem.md) | [addWindowMenu](#addwindowmenu)()                                                                                                         |             |
 
 
 
@@ -120,7 +120,7 @@ All Implemented Interfaces:<br/>
 
 ### initialize
 
-<span style="font-family: monospace; font-size: 80%;">public void __initialize__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) appName)</span>
+<span style="font-family: monospace; font-size: 80%;">public void __initialize__([Stage](https://openjfx.io/javadoc/25/javafx.graphics/javafx/stage/Stage.html) stage)</span>
 
 
 

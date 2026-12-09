@@ -17,17 +17,17 @@ All Implemented Interfaces:<br/>
 
 ##Enum Constants
 
-| Enum Constant                     | Description |
-|-----------------------------------|-------------|
-| [SERVICE_NAME](#service_name)     |             |
-| [JAR_PATH](#jar_path)             |             |
-| [PROVIDER_NAME](#provider_name)   |             |
-| [MODULE_NAME](#module_name)       |             |
-| [MODULE_VERSION](#module_version) |             |
-| [JVM_TYPE](#jvm_type)             |             |
-| [TITLE](#title)                   |             |
-| [CONTENT_TYPE](#content_type)     |             |
-| [PLATFORM](#platform)             |             |
+| Enum Constant                         | Description |
+|---------------------------------------|-------------|
+| [SERVICE_NAME](#service_name)         |             |
+| [JAR_PATH](#jar_path)                 |             |
+| [PROVIDER_NAME](#provider_name)       |             |
+| [MODULE_NAME](#module_name)           |             |
+| [MODULE_VERSION](#module_version)     |             |
+| [JVM_TYPE](#jvm_type)                 |             |
+| [TITLE](#title)                       |             |
+| [CONTENT_TYPE](#content_type)         |             |
+| [OPERATING_SYSTEM](#operating_system) |             |
 
 
 
@@ -116,9 +116,9 @@ public static final  CONTENT_TYPE
 
 ---
 
-### PLATFORM
+### OPERATING_SYSTEM
 
-public static final  PLATFORM
+public static final  OPERATING_SYSTEM
 
 
 

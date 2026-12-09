@@ -35,22 +35,30 @@ All Implemented Interfaces:<br/>
 | Modifier and Type                                                                                       | Method                                                                                                                                                                                                                                | Description                     |
 |---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|
 | public [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)                | [createProperty](#createproperty)()                                                                                                                                                                                                   |                                 |
+| public int                                                                                              | [size](#size)()                                                                                                                                                                                                                       |                                 |
 | public boolean                                                                                          | [containsKey](#containskey)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) k)                                                                                                           |                                 |
 | public [Map](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/Map.html)           | [getValuesMap](#getvaluesmap)()                                                                                                                                                                                                       |                                 |
 | public [List](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/List.html)         | [asList](#aslist)()                                                                                                                                                                                                                   |                                 |
 | public [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md)                | [getProperty](#getproperty)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                                                                                                        |                                 |
-| public int                                                                                              | [size](#size)()                                                                                                                                                                                                                       |                                 |
 | public [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html)     | [getValue](#getvalue)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                                                                                                              |                                 |
+| public C                                                                                                | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> enumClass, [PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name)       |                                 |
+| public C                                                                                                | [get](#get)([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> valueEnum, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)               |                                 |
 | public T                                                                                                | [get](#get)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                                                                                                                        |                                 |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)     | [getString](#getstring)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name)                                                                                                    |                                 |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)     | [getString](#getstring)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)                                                                                                            |                                 |
 | public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html)     | [getString](#getstring)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) defaultValue) |                                 |
+| public int                                                                                              | [getInt](#getint)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, int defaultValue)                                                                                        |                                 |
 | public int                                                                                              | [getInt](#getint)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, int defaultValue)                                                                                                |                                 |
+| public long                                                                                             | [getLong](#getlong)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, long defaultValue)                                                                                     |                                 |
 | public long                                                                                             | [getLong](#getlong)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, long defaultValue)                                                                                             |                                 |
+| public double                                                                                           | [getDouble](#getdouble)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, double defaultValue)                                                                               |                                 |
 | public double                                                                                           | [getDouble](#getdouble)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, double defaultValue)                                                                                       |                                 |
-| public double                                                                                           | [getNumber](#getnumber)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, double defaultValue)                                                                                       | For consistency with JSONSchema |
-| public long                                                                                             | [getInteger](#getinteger)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, long defaultValue)                                                                                       | For consistency with JSONSchema |
+| public boolean                                                                                          | [getBoolean](#getboolean)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, boolean defaultValue)                                                                            |                                 |
 | public boolean                                                                                          | [getBoolean](#getboolean)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, boolean defaultValue)                                                                                    |                                 |
+| public double                                                                                           | [getNumber](#getnumber)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, double defaultValue)                                                                               | For consistency with JSONSchema |
+| public double                                                                                           | [getNumber](#getnumber)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, double defaultValue)                                                                                       | For consistency with JSONSchema |
+| public long                                                                                             | [getInteger](#getinteger)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, long defaultValue)                                                                               | For consistency with JSONSchema |
+| public long                                                                                             | [getInteger](#getinteger)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, long defaultValue)                                                                                       | For consistency with JSONSchema |
 | public [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)            | [set](#set)([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) value)            |                                 |
 | public [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)            | [set](#set)([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) value)                    |                                 |
 | public [Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md)            | [addAll](#addall)([Properties](../../../../../../io/github/qishr/cascara/common/property/Properties.md) properties)                                                                                                                   | Copies                          |
@@ -76,6 +84,15 @@ All Implemented Interfaces:<br/>
 ### createProperty
 
 <span style="font-family: monospace; font-size: 80%;">public [Property](../../../../../../io/github/qishr/cascara/common/property/Property.md) __createProperty__()</span>
+
+
+
+
+---
+
+### size
+
+<span style="font-family: monospace; font-size: 80%;">public int __size__()</span>
 
 
 
@@ -123,15 +140,6 @@ public [Property](../../../../../../io/github/qishr/cascara/common/property/Prop
 
 ---
 
-### size
-
-<span style="font-family: monospace; font-size: 80%;">public int __size__()</span>
-
-
-
-
----
-
 ### getValue
 
 <span style="font-family: monospace; font-size: 80%;">public [Object](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Object.html) __getValue__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
@@ -141,6 +149,25 @@ public [Property](../../../../../../io/github/qishr/cascara/common/property/Prop
 **Specified By:**
 
 [TabularData](../../../../../../io/github/qishr/cascara/common/util/TabularData.md)
+
+
+---
+
+### get
+
+<span style="font-family: monospace; font-size: 80%;">public C __get__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> enumClass, [PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name)</span>
+
+
+
+
+---
+
+### get
+
+<span style="font-family: monospace; font-size: 80%;">@io.github.qishr.cascara.common.annotation.Experimental<br/>
+public C __get__([Class](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/Class.html)<C> valueEnum, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name)</span>
+
+
 
 
 ---
@@ -190,7 +217,25 @@ public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/jav
 
 ### getInt
 
+<span style="font-family: monospace; font-size: 80%;">public int __getInt__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, int defaultValue)</span>
+
+
+
+
+---
+
+### getInt
+
 <span style="font-family: monospace; font-size: 80%;">public int __getInt__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, int defaultValue)</span>
+
+
+
+
+---
+
+### getLong
+
+<span style="font-family: monospace; font-size: 80%;">public long __getLong__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, long defaultValue)</span>
 
 
 
@@ -208,9 +253,45 @@ public [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/jav
 
 ### getDouble
 
+<span style="font-family: monospace; font-size: 80%;">public double __getDouble__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, double defaultValue)</span>
+
+
+
+
+---
+
+### getDouble
+
 <span style="font-family: monospace; font-size: 80%;">public double __getDouble__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, double defaultValue)</span>
 
 
+
+
+---
+
+### getBoolean
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __getBoolean__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, boolean defaultValue)</span>
+
+
+
+
+---
+
+### getBoolean
+
+<span style="font-family: monospace; font-size: 80%;">public boolean __getBoolean__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, boolean defaultValue)</span>
+
+
+
+
+---
+
+### getNumber
+
+<span style="font-family: monospace; font-size: 80%;">public double __getNumber__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, double defaultValue)</span>
+
+For consistency with JSONSchema
 
 
 ---
@@ -226,18 +307,18 @@ For consistency with JSONSchema
 
 ### getInteger
 
-<span style="font-family: monospace; font-size: 80%;">public long __getInteger__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, long defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public long __getInteger__([PropertyName](../../../../../../io/github/qishr/cascara/common/property/Properties.PropertyName.md) name, long defaultValue)</span>
 
 For consistency with JSONSchema
 
 
 ---
 
-### getBoolean
+### getInteger
 
-<span style="font-family: monospace; font-size: 80%;">public boolean __getBoolean__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, boolean defaultValue)</span>
+<span style="font-family: monospace; font-size: 80%;">public long __getInteger__([String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) name, long defaultValue)</span>
 
-
+For consistency with JSONSchema
 
 
 ---

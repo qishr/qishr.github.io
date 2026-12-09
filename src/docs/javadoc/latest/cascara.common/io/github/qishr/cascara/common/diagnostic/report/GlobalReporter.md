@@ -47,16 +47,15 @@ All Implemented Interfaces:<br/>
 | public void                                                                                                             | [closeIpc](#closeipc)()                                                                                                                                                                                                                                               |                                                                             |
 | public void                                                                                                             | [report](#report)([Diagnostic](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.md) diagnostic)                                                                                                                                              | Central reporting method.                                                   |
 | protected void                                                                                                          | [logLine](#logline)([Level](../../../../../../../io/github/qishr/cascara/common/diagnostic/Diagnostic.Level.md) level, [String](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/lang/String.html) msgLine)                                          |                                                                             |
-| public static void                                                                                                      | [configureSerializer](#configureserializer)()                                                                                                                                                                                                                         |                                                                             |
 
-
-### Methods inherited from [ClassReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/ClassReporter.md)
-
-collectsProblems, self
 
 ### Methods inherited from [AbstractReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/AbstractReporter.md)
 
 trace, reportsDebug, debug, reportsTrace, warnAt, error, warnAt, isProblem, addLogger, errorAt, errorAt, infoAt, reportAnyLevel, errorAt, warnAt, setLineConsumer, infoAt, error, errorAt, errorAt, warn, errorAt, assertApiOverrideEnabled, errorAt, errorAt, warnAt, infoAt, getWriter, warn, getLevel, errorAt, log, removeLogger, isSilent, error, info, warnAt
+
+### Methods inherited from [ClassReporter](../../../../../../../io/github/qishr/cascara/common/diagnostic/report/ClassReporter.md)
+
+collectsProblems, self
 
 
 ## Field Details
@@ -309,15 +308,6 @@ Central reporting method.All other reporting methods call this.
 **Overrides:**
 
 [AbstractReporter](../../../../../../../../cascara.common/io/github/qishr/cascara/common/diagnostic/report/AbstractReporter.md#logline)
-
-
----
-
-### configureSerializer
-
-<span style="font-family: monospace; font-size: 80%;">public static void __configureSerializer__()</span>
-
-
 
 
 ---

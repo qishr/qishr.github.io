@@ -16,7 +16,6 @@ A clean, modular, JNA-powered bridge for handling macOS FileOpen events in JavaF
     |-----------------------------------------------------------------------------------------------------|-------------|
     | [java.base](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/module-summary.html)       |             |
     |                                                                                                     |             |
-    |                                                                                                     |             |
     | [java.logging](https://docs.oracle.com/en/java/javase/24/docs/api/java.logging/module-summary.html) |             |
 
 

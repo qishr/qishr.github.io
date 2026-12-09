@@ -43,6 +43,7 @@ All Implemented Interfaces:<br/>
 | [META_INITIALIZATION_FAILURE](#meta_initialization_failure) |             |
 | [GENERATOR](#generator)                                     |             |
 | [NOT_OBJECT](#not_object)                                   |             |
+| [NOT_CONCRETE](#not_concrete)                               |             |
 | [VALIDATION_WARNING](#validation_warning)                   |             |
 | [VALIDATION_ERROR](#validation_error)                       |             |
 | [MISSING_REQUIRED_PROPERTY](#missing_required_property)     |             |
@@ -285,6 +286,15 @@ public static final  GENERATOR
 ### NOT_OBJECT
 
 public static final  NOT_OBJECT
+
+
+
+
+---
+
+### NOT_CONCRETE
+
+public static final  NOT_CONCRETE
 
 
 

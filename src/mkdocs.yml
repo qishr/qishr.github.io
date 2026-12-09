@@ -91,6 +91,7 @@ plugins:
       tags_allowed:
         - Color
         - Configuration
+        - Mac
         - Reporting
         - Serialization
         - UI
@@ -114,13 +115,15 @@ nav:
           - Reporting: cascara/configuration/reporting/index.md
           - SPL: cascara/configuration/spl.md
       - Diagnostics: cascara/diagnostics/index.md
+      - Service Provider Layer: cascara/service-provider-layer/index.md
       - Cascara Schema: cascara/schema/index.md
       - Language Processors:
           - Language Processors: cascara/language-processors/index.md
+          - Cascara JSON: cascara/language-processors/json/index.md
+          - Cascara XML: cascara/language-processors/xml/index.md
           - Cascara YAML:
               - Cascara YAML: cascara/language-processors/yaml/index.md
               - Performance Comparison: cascara/language-processors/yaml/performance-comparison.md
-          - Cascara JSON: cascara/language-processors/json/index.md
           - Cascara CT:
               - Cascara CT: cascara/language-processors/ct/index.md
               - Language Reference:
@@ -137,6 +140,7 @@ nav:
           - VSIX Packeges:
               - VSIX Packeges: cascara/file-formats/vsix/index.md
               - Gradle Plugin: cascara/file-formats/vsix/gradle-plugin.md
+      - Packaging Plugins: cascara/packaging-plugins/index.md
   - Javadoc: javadoc/latest/
   - Develop Cascara:
       - Building Core Modules: cascara/develop/building-core-modules.md

@@ -54,7 +54,7 @@ Standard implementation for YAML serialization.
 
 ### Methods inherited from [AbstractSerializer](../../../../../../../../cascara.common/io/github/qishr/cascara/common/lang/processor/AbstractSerializer.md)
 
-trace, error, serialize, debug, registerTypeDescriptor, setTypeConfig, deserialize, warnInaccessible, setProviderFactoryEnabled, setHeuristicMatchEnabled, warn, getServiceProperties, deserialize, warnInaccessible
+trace, error, serialize, setAllowConcurrentUse, debug, registerTypeDescriptor, setTypeConfig, deserialize, warnInaccessible, setHeuristicMatchEnabled, setProviderFactoryEnabled, warn, trace, getServiceProperties, deserialize, warnInaccessible
 
 
 ## Method Details
